@@ -62,7 +62,7 @@ A text-to-image pipeline that turns a caption into a 512×512 image: a Transform
 | ----------------------------------------------- | ----------------------------------------------------- |
 | Reproducible FID and Inception Score evaluation | `scripts/evaluate_m3_metrics.py`                      |
 | Held-out Flickr30k FID reference preparation    | `scripts/prepare_m3_fid_images.py`                    |
-| Three-dimension parameter-sensitivity analysis  | `m3_evaluation/` and `scripts/evaluate_m3_metrics.py` |
+| Four-dimension parameter-sensitivity analysis   | `m3_evaluation/` and `scripts/evaluate_m3_metrics.py` |
 | Qualitative prompt-to-image alignment rubric    | `docs/m3_qualitative_alignment.md`                    |
 | Final report draft                              | `docs/m3_final_report_draft.md`                       |
 
@@ -73,7 +73,7 @@ python scripts/prepare_m3_fid_images.py
 python scripts/evaluate_m3_metrics.py --real-images data/flickr30k_subset/fid_test_images
 ```
 
-The preparation script downloads only the 200 held-out test images listed in `metadata.csv`; these licensed images remain local and are git-ignored. When `--real-images` is omitted, the evaluator records FID as not run and still computes Inception Score and the existing guidance, sampler/steps, and schedule sensitivity plots.
+The preparation script downloads only the 200 held-out test images listed in `metadata.csv`; these licensed images remain local and are git-ignored. The evaluator writes guidance, sampler/steps, schedule, alignment-versus-variety, and alignment-versus-compute plots from the saved 202-image sweep. When `--real-images` is omitted, it records FID as not run and still computes Inception Score and sensitivity plots.
 
 ## Repository structure
 

@@ -146,6 +146,27 @@ def write_parameter_sensitivity(summary_path: Path, results_path: Path, output_d
         fig.savefig(output_dir / "guidance_sensitivity.png", dpi=150, bbox_inches="tight")
         plt.close(fig)
 
+        if "seed_similarity" in rows:
+            fig, axis = plt.subplots(figsize=(8, 5))
+            points = axis.scatter(
+                rows["seed_similarity"], rows["clip_score"],
+                c=rows["guidance"], cmap="viridis", s=70,
+            )
+            for row in rows.itertuples():
+                axis.annotate(
+                    f"g={row.guidance:g}", (row.seed_similarity, row.clip_score),
+                    xytext=(5, 4), textcoords="offset points", fontsize=8,
+                )
+            axis.set(
+                title="Prompt alignment vs. seed variety",
+                xlabel="Mean inter-seed CLIP similarity × 100 (higher = less variety)",
+                ylabel="Prompt-image CLIP score × 100 (higher = better alignment)",
+            )
+            fig.colorbar(points, ax=axis, label="Guidance scale")
+            fig.tight_layout()
+            fig.savefig(output_dir / "alignment_diversity_tradeoff.png", dpi=150, bbox_inches="tight")
+            plt.close(fig)
+
     if "C_sampler_clip" in summary:
         clip = pd.DataFrame(summary["C_sampler_clip"])
         seconds = pd.DataFrame(summary["C_sampler_seconds"])
@@ -160,6 +181,27 @@ def write_parameter_sensitivity(summary_path: Path, results_path: Path, output_d
         axes[1].legend(fontsize=8)
         fig.tight_layout()
         fig.savefig(output_dir / "sampler_sensitivity.png", dpi=150, bbox_inches="tight")
+        plt.close(fig)
+
+        fig, axis = plt.subplots(figsize=(8, 5))
+        steps = sorted(int(value) for value in clip.index)
+        for sampler in clip.columns:
+            runtime = [float(seconds.loc[str(step), sampler]) for step in steps]
+            alignment = [float(clip.loc[str(step), sampler]) for step in steps]
+            axis.plot(runtime, alignment, marker="o", label=sampler)
+            for step, x_value, y_value in zip(steps, runtime, alignment):
+                axis.annotate(
+                    str(step), (x_value, y_value), xytext=(4, 4),
+                    textcoords="offset points", fontsize=8,
+                )
+        axis.set(
+            title="Sampler alignment vs. compute (labels = steps)",
+            xlabel="Recorded time per image on Tesla T4 (seconds)",
+            ylabel="Mean CLIP image-text score × 100",
+        )
+        axis.legend(fontsize=8)
+        fig.tight_layout()
+        fig.savefig(output_dir / "quality_compute_tradeoff.png", dpi=150, bbox_inches="tight")
         plt.close(fig)
 
     if "D_schedule" in summary:

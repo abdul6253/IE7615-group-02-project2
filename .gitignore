@@ -1,6 +1,7 @@
 # Dataset images: Flickr30k is non-commercial research use only, not redistributed.
 # Rebuild them with notebooks/01_dataset_preparation.ipynb.
 data/flickr30k_subset/images/
+data/flickr30k_subset/fid_test_images/
 
 # Zip archives made by the notebooks
 *.zip
@@ -16,6 +17,7 @@ venv/
 .cache/
 huggingface/
 models/
+inception-2015-12-05.pt
 
 # OS files
 .DS_Store

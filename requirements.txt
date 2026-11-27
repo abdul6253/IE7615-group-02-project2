@@ -11,3 +11,8 @@ pandas
 numpy
 pillow
 matplotlib
+# Milestone 3 quantitative evaluation
+clean-fid
+torchmetrics
+torch-fidelity
+scipy<1.18

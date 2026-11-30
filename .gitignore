@@ -2,6 +2,9 @@
 # Rebuild them with notebooks/01_dataset_preparation.ipynb.
 data/flickr30k_subset/images/
 
+# Metric cache files made by notebook 06
+m3_evaluation/_metrics/
+
 # Zip archives made by the notebooks
 *.zip
 

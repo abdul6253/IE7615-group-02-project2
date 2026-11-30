@@ -1,0 +1,7 @@
+difficulty,n_prompts,generated_clip,real_photo_clip,gap_gen_minus_real
+Counting (two or more),43,27.92,26.48,1.44
+Several people,46,27.49,25.75,1.74
+Colours,74,28.34,26.98,1.36
+Text or numbers,5,27.59,27.21,0.38
+Negation,1,28.8,23.85,4.95
+Long caption (15+ words),85,27.97,26.98,0.99

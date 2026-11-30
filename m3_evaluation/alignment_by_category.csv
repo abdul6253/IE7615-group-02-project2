@@ -1,0 +1,7 @@
+category,n_prompts,generated_clip,real_photo_clip,gap_gen_minus_real
+Animals,30,28.8,26.23,2.57
+Sports & action,32,28.35,26.82,1.53
+Water & beach,21,27.34,25.29,2.05
+City & street,25,29.09,25.72,3.37
+Music & performance,16,26.8,25.69,1.11
+Children,44,27.87,27.23,0.64

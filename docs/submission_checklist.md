@@ -35,3 +35,27 @@
 - [x] Push all final notebooks, documentation, generated samples, and supporting artifacts to the team's GitHub repository.
 - [x] Record the final Git commit hash or release tag for submission.
 - [x] Submit via Canvas: updated GitHub repository link + commit hash/release tag, integration write-up, generated samples gallery, training logs and summary, and notebook artifacts.
+
+---
+
+# Milestone 3 — Canvas Submission Checklist
+
+- [x] Compute FID and IS on held-out set of generated images using clean-fid and torchmetrics. (`notebooks/06_evaluation.ipynb`)
+- [x] Record FID/IS numerical results, held-out sample sizes, and reference distribution used for evaluation. (`notebooks/06_evaluation.ipynb`/`docs/Project2_M3_Draft_Report.pdf`)
+- [x] Analyze what the FID/IS results mean for our pipeline, including what the metrics capture and what they miss as well as what higher/lower scores represent. (`docs/Project2_M3_Draft_Report.pdf`)
+- [x] Curate representative set of prompts covering successful and unsuccessful generation cases for qualitative prompt-to-image alignment analysis. (`notebooks/06_evaluation.ipynb`)
+- [x] Evaluate prompt-to-image alignment using CLIP-based alignment scoring. (`notebooks/06_evaluation.ipynb`)
+- [x] Document which prompt categories perform well, poorly, and common patterns observed in generation failure.
+- [x] Conduct parameter-sensitivity study varying a minimum of three dimensions from: guidance scale, noise schedule, number of sampling steps, sampler choice, and embedding choice. (`notebooks/06_evaluation.ipynb`)
+- [x] Generate plots/tables visualiziung parameter-sensitivity tradeoffs  (quality vs compute, alignment vs diversity).
+- [x] Compare at least two model variants or conditioning configurations using the same prompts and evaluation metrics. (`notebooks/06_evaluation.ipynb`)
+- [x] Document comparitive evaluation results.
+- [x] Build evaluation notebook with reproducible FID/IS computation, prompt-alignment scoring, and parameter-sensitivity experiments. (`notebooks/06_evaluation.ipynb`)
+- [x] Organize all held-out generated images, evaluation prompts, and random seeds in the repository so results can be independently verified. (`m3_evaluation/*`)
+- [x] Save evaluation results, including FID/IS values, alignment scores, parameter-sensitivity visualizations, and comparative evaluation results. (`m3_evaluation/*`/`notebooks/06_evaluation.ipynb`/`docs/Project2_M3_Draft_Report.pdf`)
+- [x] Draft final project report (4-6 page target for the draft). (`docs/Project2_M3_Draft_Report.pdf`)
+- [x] README updated with evaluation instructions, metric definitions, experiment configs, and steps to reproduce results. (`README.md`)
+- [x] Verify the evaluation notebook runs successfully start to finish and all results are reproduced.
+- [x] Commit all evaluation artifacts, generated samples, prompts, seeds, and documentation to the project repo.
+- [x] Record final commit hash for submission.
+- [x] Submit to Canvas.

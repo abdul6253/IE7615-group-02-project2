@@ -11,3 +11,5 @@ pandas
 numpy
 pillow
 matplotlib
+reportlab
+pytorch-fid

@@ -1,0 +1,8 @@
+config,label,n_images,fid_vs_test200,fid_vs_all2000,fid_boot_std,kid_x1000_vs_all2000,inception_score,is_std,clip_score,retrieval_r1,diversity_sim,sampler,steps,guidance,encoder,seconds_per_image,peak_gpu_gb,safety_flagged
+REAL,Real test photos (reference),200,,145.16,,-0.09,11.76,1.07,26.44,83.0,51.34,,,,,,,
+A_baseline_pndm30_g7.5,"A. M1 baseline (PNDM 30, g 7.5)",200,170.7,150.48,3.98,8.4,12.3,1.54,27.7,95.5,55.57,PNDM,30.0,7.5,CLIP,4.85,6.66,0.0
+B_dpm20_g7.5,"B. DPM++ 20, g 7.5",200,173.48,152.31,3.88,9.96,11.25,1.27,27.62,92.0,55.33,DPM++,20.0,7.5,CLIP,3.24,6.66,0.0
+C_dpm20_g3,"C. DPM++ 20, g 3",200,167.32,147.48,4.22,6.02,12.05,1.58,26.45,90.5,53.77,DPM++,20.0,3.0,CLIP,3.24,6.66,1.0
+D_dpm20_g12,"D. DPM++ 20, g 12",200,176.03,155.03,3.95,11.49,12.19,0.99,27.83,92.0,57.48,DPM++,20.0,12.0,CLIP,3.24,6.66,0.0
+E_dpm10_g7.5,"E. DPM++ 10, g 7.5",200,175.61,154.31,3.9,10.63,12.52,1.67,27.47,92.0,54.89,DPM++,10.0,7.5,CLIP,1.78,6.66,1.0
+F_dpm20_g7.5_bert,"F. BERT + adapter (DPM++ 20, g 7.5)",200,171.21,150.02,3.46,10.44,11.54,1.33,23.28,72.5,53.4,DPM++,20.0,7.5,BERT+adapter,3.24,6.66,1.0

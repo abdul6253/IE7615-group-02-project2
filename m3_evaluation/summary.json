@@ -1,0 +1,348 @@
+{
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.42.1",
+  "transformers": "5.22.1",
+  "clean_fid": "?",
+  "torchmetrics": "1.9.0",
+  "held_out": {
+    "split": "test",
+    "n_prompts": 200,
+    "seeds": "42 + k",
+    "reference_for_fid": "2,000 real Flickr30k subset photos (512x512)",
+    "fid_tool": "clean-fid, mode=clean",
+    "is_tool": "torchmetrics InceptionScore, splits=5"
+  },
+  "configs": [
+    {
+      "name": "A_baseline_pndm30_g7.5",
+      "label": "A. M1 baseline (PNDM 30, g 7.5)",
+      "sampler": "PNDM",
+      "steps": 30,
+      "guidance": 7.5,
+      "encoder": "CLIP"
+    },
+    {
+      "name": "B_dpm20_g7.5",
+      "label": "B. DPM++ 20, g 7.5",
+      "sampler": "DPM++",
+      "steps": 20,
+      "guidance": 7.5,
+      "encoder": "CLIP"
+    },
+    {
+      "name": "C_dpm20_g3",
+      "label": "C. DPM++ 20, g 3",
+      "sampler": "DPM++",
+      "steps": 20,
+      "guidance": 3.0,
+      "encoder": "CLIP"
+    },
+    {
+      "name": "D_dpm20_g12",
+      "label": "D. DPM++ 20, g 12",
+      "sampler": "DPM++",
+      "steps": 20,
+      "guidance": 12.0,
+      "encoder": "CLIP"
+    },
+    {
+      "name": "E_dpm10_g7.5",
+      "label": "E. DPM++ 10, g 7.5",
+      "sampler": "DPM++",
+      "steps": 10,
+      "guidance": 7.5,
+      "encoder": "CLIP"
+    },
+    {
+      "name": "F_dpm20_g7.5_bert",
+      "label": "F. BERT + adapter (DPM++ 20, g 7.5)",
+      "sampler": "DPM++",
+      "steps": 20,
+      "guidance": 7.5,
+      "encoder": "BERT+adapter"
+    }
+  ],
+  "generation": {
+    "A_baseline_pndm30_g7.5": {
+      "seconds_per_image": 4.85,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0,
+      "generated_now": 200
+    },
+    "B_dpm20_g7.5": {
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0,
+      "generated_now": 200
+    },
+    "C_dpm20_g3": {
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1,
+      "generated_now": 200
+    },
+    "D_dpm20_g12": {
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0,
+      "generated_now": 200
+    },
+    "E_dpm10_g7.5": {
+      "seconds_per_image": 1.78,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1,
+      "generated_now": 200
+    },
+    "F_dpm20_g7.5_bert": {
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1,
+      "generated_now": 200
+    }
+  },
+  "adapter": {
+    "best_epoch": 12,
+    "best_val_loss": 0.5166,
+    "train_seconds": 341.0
+  },
+  "metrics": [
+    {
+      "config": "REAL",
+      "label": "Real test photos (reference)",
+      "n_images": 200,
+      "fid_vs_test200": null,
+      "fid_vs_all2000": 145.16,
+      "fid_boot_std": null,
+      "kid_x1000_vs_all2000": -0.09,
+      "inception_score": 11.76,
+      "is_std": 1.07,
+      "clip_score": 26.44,
+      "retrieval_r1": 83.0,
+      "diversity_sim": 51.34,
+      "sampler": null,
+      "steps": null,
+      "guidance": null,
+      "encoder": null,
+      "seconds_per_image": null,
+      "peak_gpu_gb": null,
+      "safety_flagged": null
+    },
+    {
+      "config": "A_baseline_pndm30_g7.5",
+      "label": "A. M1 baseline (PNDM 30, g 7.5)",
+      "n_images": 200,
+      "fid_vs_test200": 170.7,
+      "fid_vs_all2000": 150.48,
+      "fid_boot_std": 3.98,
+      "kid_x1000_vs_all2000": 8.4,
+      "inception_score": 12.3,
+      "is_std": 1.54,
+      "clip_score": 27.7,
+      "retrieval_r1": 95.5,
+      "diversity_sim": 55.57,
+      "sampler": "PNDM",
+      "steps": 30.0,
+      "guidance": 7.5,
+      "encoder": "CLIP",
+      "seconds_per_image": 4.85,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0.0
+    },
+    {
+      "config": "B_dpm20_g7.5",
+      "label": "B. DPM++ 20, g 7.5",
+      "n_images": 200,
+      "fid_vs_test200": 173.48,
+      "fid_vs_all2000": 152.31,
+      "fid_boot_std": 3.88,
+      "kid_x1000_vs_all2000": 9.96,
+      "inception_score": 11.25,
+      "is_std": 1.27,
+      "clip_score": 27.62,
+      "retrieval_r1": 92.0,
+      "diversity_sim": 55.33,
+      "sampler": "DPM++",
+      "steps": 20.0,
+      "guidance": 7.5,
+      "encoder": "CLIP",
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0.0
+    },
+    {
+      "config": "C_dpm20_g3",
+      "label": "C. DPM++ 20, g 3",
+      "n_images": 200,
+      "fid_vs_test200": 167.32,
+      "fid_vs_all2000": 147.48,
+      "fid_boot_std": 4.22,
+      "kid_x1000_vs_all2000": 6.02,
+      "inception_score": 12.05,
+      "is_std": 1.58,
+      "clip_score": 26.45,
+      "retrieval_r1": 90.5,
+      "diversity_sim": 53.77,
+      "sampler": "DPM++",
+      "steps": 20.0,
+      "guidance": 3.0,
+      "encoder": "CLIP",
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1.0
+    },
+    {
+      "config": "D_dpm20_g12",
+      "label": "D. DPM++ 20, g 12",
+      "n_images": 200,
+      "fid_vs_test200": 176.03,
+      "fid_vs_all2000": 155.03,
+      "fid_boot_std": 3.95,
+      "kid_x1000_vs_all2000": 11.49,
+      "inception_score": 12.19,
+      "is_std": 0.99,
+      "clip_score": 27.83,
+      "retrieval_r1": 92.0,
+      "diversity_sim": 57.48,
+      "sampler": "DPM++",
+      "steps": 20.0,
+      "guidance": 12.0,
+      "encoder": "CLIP",
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 0.0
+    },
+    {
+      "config": "E_dpm10_g7.5",
+      "label": "E. DPM++ 10, g 7.5",
+      "n_images": 200,
+      "fid_vs_test200": 175.61,
+      "fid_vs_all2000": 154.31,
+      "fid_boot_std": 3.9,
+      "kid_x1000_vs_all2000": 10.63,
+      "inception_score": 12.52,
+      "is_std": 1.67,
+      "clip_score": 27.47,
+      "retrieval_r1": 92.0,
+      "diversity_sim": 54.89,
+      "sampler": "DPM++",
+      "steps": 10.0,
+      "guidance": 7.5,
+      "encoder": "CLIP",
+      "seconds_per_image": 1.78,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1.0
+    },
+    {
+      "config": "F_dpm20_g7.5_bert",
+      "label": "F. BERT + adapter (DPM++ 20, g 7.5)",
+      "n_images": 200,
+      "fid_vs_test200": 171.21,
+      "fid_vs_all2000": 150.02,
+      "fid_boot_std": 3.46,
+      "kid_x1000_vs_all2000": 10.44,
+      "inception_score": 11.54,
+      "is_std": 1.33,
+      "clip_score": 23.28,
+      "retrieval_r1": 72.5,
+      "diversity_sim": 53.4,
+      "sampler": "DPM++",
+      "steps": 20.0,
+      "guidance": 7.5,
+      "encoder": "BERT+adapter",
+      "seconds_per_image": 3.24,
+      "peak_gpu_gb": 6.66,
+      "safety_flagged": 1.0
+    }
+  ],
+  "alignment_by_category": [
+    {
+      "category": "Animals",
+      "n_prompts": 30,
+      "generated_clip": 28.8,
+      "real_photo_clip": 26.23,
+      "gap_gen_minus_real": 2.57
+    },
+    {
+      "category": "Sports & action",
+      "n_prompts": 32,
+      "generated_clip": 28.35,
+      "real_photo_clip": 26.82,
+      "gap_gen_minus_real": 1.53
+    },
+    {
+      "category": "Water & beach",
+      "n_prompts": 21,
+      "generated_clip": 27.34,
+      "real_photo_clip": 25.29,
+      "gap_gen_minus_real": 2.05
+    },
+    {
+      "category": "City & street",
+      "n_prompts": 25,
+      "generated_clip": 29.09,
+      "real_photo_clip": 25.72,
+      "gap_gen_minus_real": 3.37
+    },
+    {
+      "category": "Music & performance",
+      "n_prompts": 16,
+      "generated_clip": 26.8,
+      "real_photo_clip": 25.69,
+      "gap_gen_minus_real": 1.11
+    },
+    {
+      "category": "Children",
+      "n_prompts": 44,
+      "generated_clip": 27.87,
+      "real_photo_clip": 27.23,
+      "gap_gen_minus_real": 0.64
+    }
+  ],
+  "alignment_by_difficulty": [
+    {
+      "difficulty": "Counting (two or more)",
+      "n_prompts": 43,
+      "generated_clip": 27.92,
+      "real_photo_clip": 26.48,
+      "gap_gen_minus_real": 1.44
+    },
+    {
+      "difficulty": "Several people",
+      "n_prompts": 46,
+      "generated_clip": 27.49,
+      "real_photo_clip": 25.75,
+      "gap_gen_minus_real": 1.74
+    },
+    {
+      "difficulty": "Colours",
+      "n_prompts": 74,
+      "generated_clip": 28.34,
+      "real_photo_clip": 26.98,
+      "gap_gen_minus_real": 1.36
+    },
+    {
+      "difficulty": "Text or numbers",
+      "n_prompts": 5,
+      "generated_clip": 27.59,
+      "real_photo_clip": 27.21,
+      "gap_gen_minus_real": 0.38
+    },
+    {
+      "difficulty": "Negation",
+      "n_prompts": 1,
+      "generated_clip": 28.8,
+      "real_photo_clip": 23.85,
+      "gap_gen_minus_real": 4.95
+    },
+    {
+      "difficulty": "Long caption (15+ words)",
+      "n_prompts": 85,
+      "generated_clip": 27.97,
+      "real_photo_clip": 26.98,
+      "gap_gen_minus_real": 0.99
+    }
+  ],
+  "total_minutes": 40.0
+}

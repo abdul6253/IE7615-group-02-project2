@@ -1,0 +1,38 @@
+{
+  "A_baseline_pndm30_g7.5": {
+    "seconds_per_image": 4.85,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 0,
+    "generated_now": 200
+  },
+  "B_dpm20_g7.5": {
+    "seconds_per_image": 3.24,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 0,
+    "generated_now": 200
+  },
+  "C_dpm20_g3": {
+    "seconds_per_image": 3.24,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 1,
+    "generated_now": 200
+  },
+  "D_dpm20_g12": {
+    "seconds_per_image": 3.24,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 0,
+    "generated_now": 200
+  },
+  "E_dpm10_g7.5": {
+    "seconds_per_image": 1.78,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 1,
+    "generated_now": 200
+  },
+  "F_dpm20_g7.5_bert": {
+    "seconds_per_image": 3.24,
+    "peak_gpu_gb": 6.66,
+    "safety_flagged": 1,
+    "generated_now": 200
+  }
+}

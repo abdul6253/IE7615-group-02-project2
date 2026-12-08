@@ -1,0 +1,1201 @@
+config,k,clip_score,real_clip,caption,filename,seed,n_words
+A_baseline_pndm30_g7.5,0,27.49,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+A_baseline_pndm30_g7.5,1,34.37,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+A_baseline_pndm30_g7.5,2,21.47,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+A_baseline_pndm30_g7.5,3,28.2,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+A_baseline_pndm30_g7.5,4,26.3,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+A_baseline_pndm30_g7.5,5,30.45,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+A_baseline_pndm30_g7.5,6,28.58,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+A_baseline_pndm30_g7.5,7,31.69,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+A_baseline_pndm30_g7.5,8,25.81,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+A_baseline_pndm30_g7.5,9,28.65,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+A_baseline_pndm30_g7.5,10,22.99,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+A_baseline_pndm30_g7.5,11,28.79,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+A_baseline_pndm30_g7.5,12,28.9,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+A_baseline_pndm30_g7.5,13,29.37,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+A_baseline_pndm30_g7.5,14,22.15,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+A_baseline_pndm30_g7.5,15,18.38,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+A_baseline_pndm30_g7.5,16,27.99,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+A_baseline_pndm30_g7.5,17,25.54,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+A_baseline_pndm30_g7.5,18,28.34,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+A_baseline_pndm30_g7.5,19,23.48,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+A_baseline_pndm30_g7.5,20,30.66,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+A_baseline_pndm30_g7.5,21,23.76,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+A_baseline_pndm30_g7.5,22,27.83,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+A_baseline_pndm30_g7.5,23,26.43,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+A_baseline_pndm30_g7.5,24,26.11,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+A_baseline_pndm30_g7.5,25,28.03,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+A_baseline_pndm30_g7.5,26,20.46,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+A_baseline_pndm30_g7.5,27,26.55,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+A_baseline_pndm30_g7.5,28,28.42,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+A_baseline_pndm30_g7.5,29,27.04,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+A_baseline_pndm30_g7.5,30,28.4,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+A_baseline_pndm30_g7.5,31,28.3,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+A_baseline_pndm30_g7.5,32,29.78,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+A_baseline_pndm30_g7.5,33,34.26,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+A_baseline_pndm30_g7.5,34,29.95,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+A_baseline_pndm30_g7.5,35,27.11,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+A_baseline_pndm30_g7.5,36,30.16,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+A_baseline_pndm30_g7.5,37,25.59,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+A_baseline_pndm30_g7.5,38,32.18,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+A_baseline_pndm30_g7.5,39,28.08,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+A_baseline_pndm30_g7.5,40,28.78,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+A_baseline_pndm30_g7.5,41,23.84,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+A_baseline_pndm30_g7.5,42,28.37,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+A_baseline_pndm30_g7.5,43,25.0,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+A_baseline_pndm30_g7.5,44,32.55,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+A_baseline_pndm30_g7.5,45,31.65,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+A_baseline_pndm30_g7.5,46,32.23,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+A_baseline_pndm30_g7.5,47,22.77,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+A_baseline_pndm30_g7.5,48,24.81,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+A_baseline_pndm30_g7.5,49,28.54,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+A_baseline_pndm30_g7.5,50,35.3,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+A_baseline_pndm30_g7.5,51,26.13,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+A_baseline_pndm30_g7.5,52,30.7,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+A_baseline_pndm30_g7.5,53,24.76,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+A_baseline_pndm30_g7.5,54,24.86,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+A_baseline_pndm30_g7.5,55,29.2,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+A_baseline_pndm30_g7.5,56,22.96,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+A_baseline_pndm30_g7.5,57,26.28,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+A_baseline_pndm30_g7.5,58,29.74,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+A_baseline_pndm30_g7.5,59,26.45,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+A_baseline_pndm30_g7.5,60,34.77,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+A_baseline_pndm30_g7.5,61,26.71,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+A_baseline_pndm30_g7.5,62,22.95,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+A_baseline_pndm30_g7.5,63,28.95,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+A_baseline_pndm30_g7.5,64,31.07,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+A_baseline_pndm30_g7.5,65,25.96,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+A_baseline_pndm30_g7.5,66,28.52,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+A_baseline_pndm30_g7.5,67,22.31,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+A_baseline_pndm30_g7.5,68,29.14,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+A_baseline_pndm30_g7.5,69,25.48,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+A_baseline_pndm30_g7.5,70,26.74,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+A_baseline_pndm30_g7.5,71,27.79,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+A_baseline_pndm30_g7.5,72,27.3,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+A_baseline_pndm30_g7.5,73,23.68,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+A_baseline_pndm30_g7.5,74,29.15,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+A_baseline_pndm30_g7.5,75,26.12,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+A_baseline_pndm30_g7.5,76,28.03,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+A_baseline_pndm30_g7.5,77,24.59,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+A_baseline_pndm30_g7.5,78,31.93,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+A_baseline_pndm30_g7.5,79,24.02,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+A_baseline_pndm30_g7.5,80,20.89,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+A_baseline_pndm30_g7.5,81,24.9,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+A_baseline_pndm30_g7.5,82,31.69,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+A_baseline_pndm30_g7.5,83,26.63,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+A_baseline_pndm30_g7.5,84,25.12,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+A_baseline_pndm30_g7.5,85,30.5,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+A_baseline_pndm30_g7.5,86,26.37,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+A_baseline_pndm30_g7.5,87,23.71,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+A_baseline_pndm30_g7.5,88,28.83,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+A_baseline_pndm30_g7.5,89,26.49,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+A_baseline_pndm30_g7.5,90,26.13,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+A_baseline_pndm30_g7.5,91,29.59,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+A_baseline_pndm30_g7.5,92,28.81,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+A_baseline_pndm30_g7.5,93,26.87,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+A_baseline_pndm30_g7.5,94,28.79,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+A_baseline_pndm30_g7.5,95,24.92,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+A_baseline_pndm30_g7.5,96,26.36,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+A_baseline_pndm30_g7.5,97,27.78,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+A_baseline_pndm30_g7.5,98,21.61,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+A_baseline_pndm30_g7.5,99,27.33,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+A_baseline_pndm30_g7.5,100,29.22,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+A_baseline_pndm30_g7.5,101,31.46,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+A_baseline_pndm30_g7.5,102,24.37,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+A_baseline_pndm30_g7.5,103,26.0,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+A_baseline_pndm30_g7.5,104,27.53,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+A_baseline_pndm30_g7.5,105,32.56,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+A_baseline_pndm30_g7.5,106,21.84,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+A_baseline_pndm30_g7.5,107,35.15,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+A_baseline_pndm30_g7.5,108,32.16,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+A_baseline_pndm30_g7.5,109,31.61,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+A_baseline_pndm30_g7.5,110,27.52,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+A_baseline_pndm30_g7.5,111,35.03,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+A_baseline_pndm30_g7.5,112,19.49,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+A_baseline_pndm30_g7.5,113,24.99,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+A_baseline_pndm30_g7.5,114,33.43,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+A_baseline_pndm30_g7.5,115,30.65,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+A_baseline_pndm30_g7.5,116,35.4,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+A_baseline_pndm30_g7.5,117,31.2,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+A_baseline_pndm30_g7.5,118,29.41,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+A_baseline_pndm30_g7.5,119,28.24,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+A_baseline_pndm30_g7.5,120,34.05,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+A_baseline_pndm30_g7.5,121,29.82,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+A_baseline_pndm30_g7.5,122,33.03,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+A_baseline_pndm30_g7.5,123,26.69,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+A_baseline_pndm30_g7.5,124,26.53,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+A_baseline_pndm30_g7.5,125,30.14,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+A_baseline_pndm30_g7.5,126,22.49,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+A_baseline_pndm30_g7.5,127,26.74,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+A_baseline_pndm30_g7.5,128,25.53,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+A_baseline_pndm30_g7.5,129,25.88,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+A_baseline_pndm30_g7.5,130,26.39,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+A_baseline_pndm30_g7.5,131,23.68,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+A_baseline_pndm30_g7.5,132,27.62,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+A_baseline_pndm30_g7.5,133,30.11,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+A_baseline_pndm30_g7.5,134,24.55,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+A_baseline_pndm30_g7.5,135,25.01,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+A_baseline_pndm30_g7.5,136,32.01,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+A_baseline_pndm30_g7.5,137,33.64,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+A_baseline_pndm30_g7.5,138,29.79,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+A_baseline_pndm30_g7.5,139,24.72,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+A_baseline_pndm30_g7.5,140,31.31,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+A_baseline_pndm30_g7.5,141,34.55,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+A_baseline_pndm30_g7.5,142,26.56,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+A_baseline_pndm30_g7.5,143,33.11,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+A_baseline_pndm30_g7.5,144,26.91,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+A_baseline_pndm30_g7.5,145,22.06,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+A_baseline_pndm30_g7.5,146,24.06,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+A_baseline_pndm30_g7.5,147,26.25,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+A_baseline_pndm30_g7.5,148,29.19,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+A_baseline_pndm30_g7.5,149,27.47,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+A_baseline_pndm30_g7.5,150,27.75,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+A_baseline_pndm30_g7.5,151,31.06,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+A_baseline_pndm30_g7.5,152,27.71,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+A_baseline_pndm30_g7.5,153,27.19,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+A_baseline_pndm30_g7.5,154,30.58,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+A_baseline_pndm30_g7.5,155,26.99,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+A_baseline_pndm30_g7.5,156,26.17,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+A_baseline_pndm30_g7.5,157,31.46,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+A_baseline_pndm30_g7.5,158,29.32,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+A_baseline_pndm30_g7.5,159,23.29,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+A_baseline_pndm30_g7.5,160,30.7,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+A_baseline_pndm30_g7.5,161,27.69,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+A_baseline_pndm30_g7.5,162,19.52,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+A_baseline_pndm30_g7.5,163,25.63,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+A_baseline_pndm30_g7.5,164,30.07,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+A_baseline_pndm30_g7.5,165,30.7,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+A_baseline_pndm30_g7.5,166,27.44,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+A_baseline_pndm30_g7.5,167,29.79,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+A_baseline_pndm30_g7.5,168,23.12,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+A_baseline_pndm30_g7.5,169,21.03,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+A_baseline_pndm30_g7.5,170,23.39,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+A_baseline_pndm30_g7.5,171,28.77,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+A_baseline_pndm30_g7.5,172,32.16,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+A_baseline_pndm30_g7.5,173,26.72,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+A_baseline_pndm30_g7.5,174,26.09,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+A_baseline_pndm30_g7.5,175,25.05,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+A_baseline_pndm30_g7.5,176,26.28,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+A_baseline_pndm30_g7.5,177,26.91,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+A_baseline_pndm30_g7.5,178,28.66,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+A_baseline_pndm30_g7.5,179,22.56,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+A_baseline_pndm30_g7.5,180,25.13,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+A_baseline_pndm30_g7.5,181,30.2,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+A_baseline_pndm30_g7.5,182,29.07,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+A_baseline_pndm30_g7.5,183,25.92,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+A_baseline_pndm30_g7.5,184,27.8,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+A_baseline_pndm30_g7.5,185,28.8,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+A_baseline_pndm30_g7.5,186,34.56,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+A_baseline_pndm30_g7.5,187,27.08,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+A_baseline_pndm30_g7.5,188,27.27,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+A_baseline_pndm30_g7.5,189,22.2,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+A_baseline_pndm30_g7.5,190,28.81,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+A_baseline_pndm30_g7.5,191,25.89,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+A_baseline_pndm30_g7.5,192,27.26,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+A_baseline_pndm30_g7.5,193,28.65,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+A_baseline_pndm30_g7.5,194,27.31,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+A_baseline_pndm30_g7.5,195,30.4,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+A_baseline_pndm30_g7.5,196,30.99,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+A_baseline_pndm30_g7.5,197,32.23,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+A_baseline_pndm30_g7.5,198,25.77,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+A_baseline_pndm30_g7.5,199,32.35,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10
+B_dpm20_g7.5,0,31.46,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+B_dpm20_g7.5,1,36.05,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+B_dpm20_g7.5,2,24.09,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+B_dpm20_g7.5,3,27.38,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+B_dpm20_g7.5,4,24.76,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+B_dpm20_g7.5,5,30.55,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+B_dpm20_g7.5,6,28.96,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+B_dpm20_g7.5,7,33.46,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+B_dpm20_g7.5,8,23.44,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+B_dpm20_g7.5,9,28.69,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+B_dpm20_g7.5,10,24.42,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+B_dpm20_g7.5,11,27.96,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+B_dpm20_g7.5,12,31.42,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+B_dpm20_g7.5,13,30.89,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+B_dpm20_g7.5,14,22.06,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+B_dpm20_g7.5,15,19.62,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+B_dpm20_g7.5,16,27.62,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+B_dpm20_g7.5,17,26.71,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+B_dpm20_g7.5,18,27.47,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+B_dpm20_g7.5,19,23.47,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+B_dpm20_g7.5,20,30.3,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+B_dpm20_g7.5,21,27.29,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+B_dpm20_g7.5,22,27.84,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+B_dpm20_g7.5,23,27.6,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+B_dpm20_g7.5,24,25.33,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+B_dpm20_g7.5,25,23.32,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+B_dpm20_g7.5,26,20.15,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+B_dpm20_g7.5,27,24.94,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+B_dpm20_g7.5,28,28.09,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+B_dpm20_g7.5,29,28.63,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+B_dpm20_g7.5,30,29.26,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+B_dpm20_g7.5,31,28.4,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+B_dpm20_g7.5,32,31.19,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+B_dpm20_g7.5,33,31.64,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+B_dpm20_g7.5,34,30.83,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+B_dpm20_g7.5,35,29.22,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+B_dpm20_g7.5,36,30.9,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+B_dpm20_g7.5,37,23.89,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+B_dpm20_g7.5,38,27.73,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+B_dpm20_g7.5,39,28.09,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+B_dpm20_g7.5,40,28.36,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+B_dpm20_g7.5,41,22.77,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+B_dpm20_g7.5,42,29.82,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+B_dpm20_g7.5,43,25.21,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+B_dpm20_g7.5,44,30.52,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+B_dpm20_g7.5,45,32.06,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+B_dpm20_g7.5,46,30.33,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+B_dpm20_g7.5,47,20.69,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+B_dpm20_g7.5,48,27.53,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+B_dpm20_g7.5,49,29.16,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+B_dpm20_g7.5,50,34.58,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+B_dpm20_g7.5,51,28.92,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+B_dpm20_g7.5,52,30.1,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+B_dpm20_g7.5,53,24.45,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+B_dpm20_g7.5,54,28.58,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+B_dpm20_g7.5,55,27.56,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+B_dpm20_g7.5,56,24.93,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+B_dpm20_g7.5,57,30.32,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+B_dpm20_g7.5,58,28.81,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+B_dpm20_g7.5,59,26.8,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+B_dpm20_g7.5,60,34.84,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+B_dpm20_g7.5,61,27.19,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+B_dpm20_g7.5,62,24.21,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+B_dpm20_g7.5,63,29.84,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+B_dpm20_g7.5,64,30.53,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+B_dpm20_g7.5,65,23.59,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+B_dpm20_g7.5,66,28.23,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+B_dpm20_g7.5,67,20.81,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+B_dpm20_g7.5,68,26.76,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+B_dpm20_g7.5,69,24.76,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+B_dpm20_g7.5,70,27.9,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+B_dpm20_g7.5,71,25.92,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+B_dpm20_g7.5,72,28.08,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+B_dpm20_g7.5,73,23.33,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+B_dpm20_g7.5,74,28.35,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+B_dpm20_g7.5,75,28.93,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+B_dpm20_g7.5,76,24.89,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+B_dpm20_g7.5,77,25.34,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+B_dpm20_g7.5,78,30.16,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+B_dpm20_g7.5,79,29.74,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+B_dpm20_g7.5,80,21.76,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+B_dpm20_g7.5,81,26.0,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+B_dpm20_g7.5,82,30.39,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+B_dpm20_g7.5,83,25.86,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+B_dpm20_g7.5,84,23.57,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+B_dpm20_g7.5,85,29.19,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+B_dpm20_g7.5,86,27.27,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+B_dpm20_g7.5,87,24.21,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+B_dpm20_g7.5,88,28.85,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+B_dpm20_g7.5,89,27.52,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+B_dpm20_g7.5,90,24.28,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+B_dpm20_g7.5,91,26.55,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+B_dpm20_g7.5,92,25.73,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+B_dpm20_g7.5,93,27.27,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+B_dpm20_g7.5,94,27.92,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+B_dpm20_g7.5,95,27.6,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+B_dpm20_g7.5,96,27.2,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+B_dpm20_g7.5,97,32.24,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+B_dpm20_g7.5,98,24.99,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+B_dpm20_g7.5,99,26.68,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+B_dpm20_g7.5,100,28.86,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+B_dpm20_g7.5,101,31.46,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+B_dpm20_g7.5,102,25.02,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+B_dpm20_g7.5,103,28.14,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+B_dpm20_g7.5,104,28.11,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+B_dpm20_g7.5,105,29.9,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+B_dpm20_g7.5,106,20.82,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+B_dpm20_g7.5,107,34.58,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+B_dpm20_g7.5,108,31.72,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+B_dpm20_g7.5,109,30.76,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+B_dpm20_g7.5,110,26.63,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+B_dpm20_g7.5,111,41.79,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+B_dpm20_g7.5,112,18.96,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+B_dpm20_g7.5,113,23.71,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+B_dpm20_g7.5,114,34.6,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+B_dpm20_g7.5,115,29.75,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+B_dpm20_g7.5,116,31.08,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+B_dpm20_g7.5,117,27.49,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+B_dpm20_g7.5,118,29.63,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+B_dpm20_g7.5,119,27.0,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+B_dpm20_g7.5,120,30.41,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+B_dpm20_g7.5,121,28.26,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+B_dpm20_g7.5,122,32.34,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+B_dpm20_g7.5,123,27.95,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+B_dpm20_g7.5,124,26.17,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+B_dpm20_g7.5,125,27.81,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+B_dpm20_g7.5,126,21.83,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+B_dpm20_g7.5,127,25.94,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+B_dpm20_g7.5,128,26.87,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+B_dpm20_g7.5,129,25.59,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+B_dpm20_g7.5,130,27.98,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+B_dpm20_g7.5,131,23.21,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+B_dpm20_g7.5,132,28.03,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+B_dpm20_g7.5,133,32.27,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+B_dpm20_g7.5,134,24.17,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+B_dpm20_g7.5,135,26.3,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+B_dpm20_g7.5,136,32.91,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+B_dpm20_g7.5,137,26.97,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+B_dpm20_g7.5,138,29.62,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+B_dpm20_g7.5,139,27.55,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+B_dpm20_g7.5,140,29.63,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+B_dpm20_g7.5,141,32.91,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+B_dpm20_g7.5,142,28.88,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+B_dpm20_g7.5,143,32.14,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+B_dpm20_g7.5,144,28.88,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+B_dpm20_g7.5,145,24.55,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+B_dpm20_g7.5,146,24.02,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+B_dpm20_g7.5,147,26.47,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+B_dpm20_g7.5,148,28.98,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+B_dpm20_g7.5,149,27.22,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+B_dpm20_g7.5,150,28.16,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+B_dpm20_g7.5,151,29.51,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+B_dpm20_g7.5,152,31.94,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+B_dpm20_g7.5,153,24.38,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+B_dpm20_g7.5,154,31.06,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+B_dpm20_g7.5,155,26.91,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+B_dpm20_g7.5,156,24.99,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+B_dpm20_g7.5,157,33.23,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+B_dpm20_g7.5,158,29.73,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+B_dpm20_g7.5,159,23.23,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+B_dpm20_g7.5,160,31.32,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+B_dpm20_g7.5,161,27.47,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+B_dpm20_g7.5,162,18.53,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+B_dpm20_g7.5,163,27.44,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+B_dpm20_g7.5,164,28.27,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+B_dpm20_g7.5,165,26.87,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+B_dpm20_g7.5,166,26.75,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+B_dpm20_g7.5,167,27.7,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+B_dpm20_g7.5,168,21.36,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+B_dpm20_g7.5,169,21.86,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+B_dpm20_g7.5,170,23.87,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+B_dpm20_g7.5,171,29.12,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+B_dpm20_g7.5,172,31.13,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+B_dpm20_g7.5,173,26.98,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+B_dpm20_g7.5,174,26.32,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+B_dpm20_g7.5,175,24.69,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+B_dpm20_g7.5,176,27.01,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+B_dpm20_g7.5,177,28.28,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+B_dpm20_g7.5,178,27.22,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+B_dpm20_g7.5,179,24.05,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+B_dpm20_g7.5,180,25.96,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+B_dpm20_g7.5,181,30.45,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+B_dpm20_g7.5,182,29.92,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+B_dpm20_g7.5,183,24.55,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+B_dpm20_g7.5,184,27.03,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+B_dpm20_g7.5,185,30.62,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+B_dpm20_g7.5,186,23.8,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+B_dpm20_g7.5,187,26.45,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+B_dpm20_g7.5,188,28.8,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+B_dpm20_g7.5,189,23.28,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+B_dpm20_g7.5,190,28.46,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+B_dpm20_g7.5,191,26.9,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+B_dpm20_g7.5,192,25.35,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+B_dpm20_g7.5,193,22.75,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+B_dpm20_g7.5,194,28.93,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+B_dpm20_g7.5,195,31.24,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+B_dpm20_g7.5,196,29.4,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+B_dpm20_g7.5,197,32.47,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+B_dpm20_g7.5,198,25.09,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+B_dpm20_g7.5,199,32.77,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10
+C_dpm20_g3,0,28.25,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+C_dpm20_g3,1,28.9,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+C_dpm20_g3,2,22.03,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+C_dpm20_g3,3,28.41,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+C_dpm20_g3,4,25.27,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+C_dpm20_g3,5,25.57,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+C_dpm20_g3,6,28.61,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+C_dpm20_g3,7,29.03,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+C_dpm20_g3,8,22.98,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+C_dpm20_g3,9,27.64,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+C_dpm20_g3,10,22.91,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+C_dpm20_g3,11,27.02,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+C_dpm20_g3,12,24.03,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+C_dpm20_g3,13,29.43,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+C_dpm20_g3,14,21.07,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+C_dpm20_g3,15,22.3,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+C_dpm20_g3,16,27.15,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+C_dpm20_g3,17,28.3,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+C_dpm20_g3,18,26.55,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+C_dpm20_g3,19,23.6,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+C_dpm20_g3,20,30.14,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+C_dpm20_g3,21,24.28,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+C_dpm20_g3,22,26.9,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+C_dpm20_g3,23,22.04,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+C_dpm20_g3,24,26.39,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+C_dpm20_g3,25,27.33,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+C_dpm20_g3,26,26.09,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+C_dpm20_g3,27,28.62,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+C_dpm20_g3,28,25.19,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+C_dpm20_g3,29,26.16,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+C_dpm20_g3,30,24.65,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+C_dpm20_g3,31,24.67,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+C_dpm20_g3,32,30.44,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+C_dpm20_g3,33,28.31,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+C_dpm20_g3,34,30.45,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+C_dpm20_g3,35,25.12,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+C_dpm20_g3,36,22.98,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+C_dpm20_g3,37,21.45,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+C_dpm20_g3,38,30.32,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+C_dpm20_g3,39,23.52,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+C_dpm20_g3,40,26.81,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+C_dpm20_g3,41,23.97,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+C_dpm20_g3,42,25.89,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+C_dpm20_g3,43,22.04,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+C_dpm20_g3,44,32.72,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+C_dpm20_g3,45,32.53,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+C_dpm20_g3,46,27.46,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+C_dpm20_g3,47,22.05,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+C_dpm20_g3,48,25.6,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+C_dpm20_g3,49,28.36,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+C_dpm20_g3,50,30.63,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+C_dpm20_g3,51,27.56,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+C_dpm20_g3,52,32.64,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+C_dpm20_g3,53,22.84,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+C_dpm20_g3,54,23.1,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+C_dpm20_g3,55,28.02,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+C_dpm20_g3,56,24.52,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+C_dpm20_g3,57,31.63,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+C_dpm20_g3,58,25.02,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+C_dpm20_g3,59,24.98,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+C_dpm20_g3,60,29.29,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+C_dpm20_g3,61,32.18,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+C_dpm20_g3,62,22.3,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+C_dpm20_g3,63,28.08,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+C_dpm20_g3,64,31.05,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+C_dpm20_g3,65,23.46,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+C_dpm20_g3,66,27.32,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+C_dpm20_g3,67,23.97,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+C_dpm20_g3,68,26.35,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+C_dpm20_g3,69,25.17,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+C_dpm20_g3,70,27.24,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+C_dpm20_g3,71,26.44,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+C_dpm20_g3,72,27.75,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+C_dpm20_g3,73,23.35,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+C_dpm20_g3,74,31.87,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+C_dpm20_g3,75,25.51,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+C_dpm20_g3,76,24.06,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+C_dpm20_g3,77,23.65,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+C_dpm20_g3,78,29.49,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+C_dpm20_g3,79,27.08,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+C_dpm20_g3,80,19.69,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+C_dpm20_g3,81,25.52,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+C_dpm20_g3,82,28.59,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+C_dpm20_g3,83,24.22,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+C_dpm20_g3,84,23.38,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+C_dpm20_g3,85,30.3,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+C_dpm20_g3,86,26.35,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+C_dpm20_g3,87,23.53,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+C_dpm20_g3,88,27.16,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+C_dpm20_g3,89,20.62,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+C_dpm20_g3,90,27.33,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+C_dpm20_g3,91,30.0,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+C_dpm20_g3,92,29.75,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+C_dpm20_g3,93,26.28,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+C_dpm20_g3,94,30.47,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+C_dpm20_g3,95,23.73,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+C_dpm20_g3,96,25.61,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+C_dpm20_g3,97,28.08,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+C_dpm20_g3,98,21.83,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+C_dpm20_g3,99,23.41,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+C_dpm20_g3,100,26.45,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+C_dpm20_g3,101,27.63,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+C_dpm20_g3,102,21.09,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+C_dpm20_g3,103,28.52,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+C_dpm20_g3,104,28.85,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+C_dpm20_g3,105,29.16,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+C_dpm20_g3,106,20.34,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+C_dpm20_g3,107,33.69,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+C_dpm20_g3,108,31.08,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+C_dpm20_g3,109,31.26,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+C_dpm20_g3,110,26.27,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+C_dpm20_g3,111,31.73,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+C_dpm20_g3,112,18.89,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+C_dpm20_g3,113,23.34,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+C_dpm20_g3,114,28.25,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+C_dpm20_g3,115,18.85,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+C_dpm20_g3,116,28.35,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+C_dpm20_g3,117,27.99,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+C_dpm20_g3,118,30.96,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+C_dpm20_g3,119,26.28,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+C_dpm20_g3,120,28.34,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+C_dpm20_g3,121,26.46,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+C_dpm20_g3,122,34.1,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+C_dpm20_g3,123,27.51,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+C_dpm20_g3,124,24.84,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+C_dpm20_g3,125,25.15,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+C_dpm20_g3,126,21.59,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+C_dpm20_g3,127,25.09,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+C_dpm20_g3,128,26.99,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+C_dpm20_g3,129,24.87,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+C_dpm20_g3,130,26.82,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+C_dpm20_g3,131,23.42,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+C_dpm20_g3,132,27.41,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+C_dpm20_g3,133,31.88,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+C_dpm20_g3,134,21.01,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+C_dpm20_g3,135,21.54,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+C_dpm20_g3,136,28.01,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+C_dpm20_g3,137,30.16,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+C_dpm20_g3,138,32.17,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+C_dpm20_g3,139,25.53,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+C_dpm20_g3,140,32.22,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+C_dpm20_g3,141,30.83,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+C_dpm20_g3,142,24.9,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+C_dpm20_g3,143,27.85,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+C_dpm20_g3,144,29.8,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+C_dpm20_g3,145,28.23,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+C_dpm20_g3,146,20.33,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+C_dpm20_g3,147,23.99,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+C_dpm20_g3,148,29.73,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+C_dpm20_g3,149,26.16,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+C_dpm20_g3,150,28.48,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+C_dpm20_g3,151,28.18,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+C_dpm20_g3,152,27.9,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+C_dpm20_g3,153,25.48,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+C_dpm20_g3,154,30.83,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+C_dpm20_g3,155,27.61,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+C_dpm20_g3,156,22.65,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+C_dpm20_g3,157,29.72,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+C_dpm20_g3,158,27.45,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+C_dpm20_g3,159,20.77,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+C_dpm20_g3,160,29.39,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+C_dpm20_g3,161,25.45,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+C_dpm20_g3,162,17.9,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+C_dpm20_g3,163,21.53,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+C_dpm20_g3,164,23.38,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+C_dpm20_g3,165,24.71,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+C_dpm20_g3,166,25.78,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+C_dpm20_g3,167,27.97,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+C_dpm20_g3,168,23.03,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+C_dpm20_g3,169,20.43,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+C_dpm20_g3,170,19.78,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+C_dpm20_g3,171,26.89,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+C_dpm20_g3,172,27.66,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+C_dpm20_g3,173,25.17,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+C_dpm20_g3,174,25.06,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+C_dpm20_g3,175,24.79,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+C_dpm20_g3,176,26.35,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+C_dpm20_g3,177,26.7,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+C_dpm20_g3,178,31.12,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+C_dpm20_g3,179,25.32,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+C_dpm20_g3,180,27.92,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+C_dpm20_g3,181,25.75,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+C_dpm20_g3,182,28.26,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+C_dpm20_g3,183,27.27,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+C_dpm20_g3,184,26.32,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+C_dpm20_g3,185,28.62,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+C_dpm20_g3,186,29.15,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+C_dpm20_g3,187,24.86,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+C_dpm20_g3,188,28.19,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+C_dpm20_g3,189,28.77,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+C_dpm20_g3,190,29.7,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+C_dpm20_g3,191,25.54,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+C_dpm20_g3,192,25.83,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+C_dpm20_g3,193,19.26,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+C_dpm20_g3,194,26.87,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+C_dpm20_g3,195,30.05,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+C_dpm20_g3,196,27.88,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+C_dpm20_g3,197,22.62,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+C_dpm20_g3,198,28.31,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+C_dpm20_g3,199,31.82,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10
+D_dpm20_g12,0,29.11,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+D_dpm20_g12,1,40.28,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+D_dpm20_g12,2,23.12,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+D_dpm20_g12,3,27.03,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+D_dpm20_g12,4,25.5,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+D_dpm20_g12,5,32.39,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+D_dpm20_g12,6,27.87,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+D_dpm20_g12,7,32.73,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+D_dpm20_g12,8,23.41,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+D_dpm20_g12,9,29.33,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+D_dpm20_g12,10,19.39,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+D_dpm20_g12,11,26.2,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+D_dpm20_g12,12,26.61,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+D_dpm20_g12,13,30.64,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+D_dpm20_g12,14,21.6,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+D_dpm20_g12,15,19.81,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+D_dpm20_g12,16,30.27,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+D_dpm20_g12,17,24.85,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+D_dpm20_g12,18,24.42,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+D_dpm20_g12,19,23.74,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+D_dpm20_g12,20,30.18,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+D_dpm20_g12,21,25.19,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+D_dpm20_g12,22,27.12,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+D_dpm20_g12,23,27.79,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+D_dpm20_g12,24,25.85,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+D_dpm20_g12,25,29.03,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+D_dpm20_g12,26,28.86,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+D_dpm20_g12,27,23.89,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+D_dpm20_g12,28,26.11,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+D_dpm20_g12,29,29.38,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+D_dpm20_g12,30,31.12,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+D_dpm20_g12,31,27.71,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+D_dpm20_g12,32,28.85,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+D_dpm20_g12,33,31.73,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+D_dpm20_g12,34,32.5,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+D_dpm20_g12,35,26.65,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+D_dpm20_g12,36,32.9,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+D_dpm20_g12,37,21.73,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+D_dpm20_g12,38,30.34,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+D_dpm20_g12,39,29.2,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+D_dpm20_g12,40,27.19,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+D_dpm20_g12,41,21.93,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+D_dpm20_g12,42,27.93,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+D_dpm20_g12,43,26.46,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+D_dpm20_g12,44,30.12,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+D_dpm20_g12,45,30.92,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+D_dpm20_g12,46,30.26,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+D_dpm20_g12,47,20.07,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+D_dpm20_g12,48,27.73,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+D_dpm20_g12,49,28.93,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+D_dpm20_g12,50,37.21,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+D_dpm20_g12,51,25.57,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+D_dpm20_g12,52,29.48,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+D_dpm20_g12,53,24.57,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+D_dpm20_g12,54,29.88,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+D_dpm20_g12,55,27.38,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+D_dpm20_g12,56,21.8,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+D_dpm20_g12,57,30.76,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+D_dpm20_g12,58,30.17,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+D_dpm20_g12,59,30.3,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+D_dpm20_g12,60,36.09,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+D_dpm20_g12,61,28.51,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+D_dpm20_g12,62,24.64,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+D_dpm20_g12,63,27.32,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+D_dpm20_g12,64,31.79,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+D_dpm20_g12,65,23.39,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+D_dpm20_g12,66,31.89,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+D_dpm20_g12,67,22.0,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+D_dpm20_g12,68,26.59,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+D_dpm20_g12,69,24.87,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+D_dpm20_g12,70,26.76,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+D_dpm20_g12,71,21.58,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+D_dpm20_g12,72,28.22,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+D_dpm20_g12,73,23.96,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+D_dpm20_g12,74,29.39,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+D_dpm20_g12,75,27.36,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+D_dpm20_g12,76,24.27,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+D_dpm20_g12,77,24.4,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+D_dpm20_g12,78,32.56,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+D_dpm20_g12,79,26.33,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+D_dpm20_g12,80,21.68,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+D_dpm20_g12,81,27.23,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+D_dpm20_g12,82,35.46,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+D_dpm20_g12,83,22.41,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+D_dpm20_g12,84,23.94,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+D_dpm20_g12,85,31.05,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+D_dpm20_g12,86,25.39,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+D_dpm20_g12,87,22.83,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+D_dpm20_g12,88,33.58,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+D_dpm20_g12,89,28.85,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+D_dpm20_g12,90,25.26,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+D_dpm20_g12,91,31.43,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+D_dpm20_g12,92,27.94,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+D_dpm20_g12,93,27.8,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+D_dpm20_g12,94,31.15,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+D_dpm20_g12,95,26.4,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+D_dpm20_g12,96,24.86,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+D_dpm20_g12,97,25.98,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+D_dpm20_g12,98,25.08,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+D_dpm20_g12,99,26.49,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+D_dpm20_g12,100,28.49,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+D_dpm20_g12,101,32.03,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+D_dpm20_g12,102,26.23,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+D_dpm20_g12,103,26.89,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+D_dpm20_g12,104,30.86,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+D_dpm20_g12,105,32.16,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+D_dpm20_g12,106,22.88,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+D_dpm20_g12,107,34.32,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+D_dpm20_g12,108,30.06,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+D_dpm20_g12,109,26.7,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+D_dpm20_g12,110,27.69,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+D_dpm20_g12,111,36.13,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+D_dpm20_g12,112,20.96,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+D_dpm20_g12,113,24.65,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+D_dpm20_g12,114,33.35,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+D_dpm20_g12,115,31.1,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+D_dpm20_g12,116,36.41,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+D_dpm20_g12,117,28.47,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+D_dpm20_g12,118,31.1,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+D_dpm20_g12,119,26.45,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+D_dpm20_g12,120,32.87,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+D_dpm20_g12,121,27.12,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+D_dpm20_g12,122,31.09,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+D_dpm20_g12,123,27.84,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+D_dpm20_g12,124,26.85,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+D_dpm20_g12,125,31.08,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+D_dpm20_g12,126,22.06,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+D_dpm20_g12,127,26.73,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+D_dpm20_g12,128,27.97,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+D_dpm20_g12,129,26.33,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+D_dpm20_g12,130,25.11,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+D_dpm20_g12,131,23.75,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+D_dpm20_g12,132,28.11,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+D_dpm20_g12,133,32.24,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+D_dpm20_g12,134,29.14,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+D_dpm20_g12,135,29.13,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+D_dpm20_g12,136,29.77,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+D_dpm20_g12,137,25.78,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+D_dpm20_g12,138,27.66,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+D_dpm20_g12,139,25.21,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+D_dpm20_g12,140,29.4,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+D_dpm20_g12,141,34.92,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+D_dpm20_g12,142,24.81,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+D_dpm20_g12,143,31.97,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+D_dpm20_g12,144,29.5,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+D_dpm20_g12,145,28.75,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+D_dpm20_g12,146,25.56,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+D_dpm20_g12,147,25.56,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+D_dpm20_g12,148,30.23,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+D_dpm20_g12,149,27.38,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+D_dpm20_g12,150,27.3,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+D_dpm20_g12,151,32.49,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+D_dpm20_g12,152,29.87,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+D_dpm20_g12,153,23.77,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+D_dpm20_g12,154,30.02,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+D_dpm20_g12,155,27.81,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+D_dpm20_g12,156,25.83,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+D_dpm20_g12,157,35.97,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+D_dpm20_g12,158,31.31,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+D_dpm20_g12,159,23.53,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+D_dpm20_g12,160,29.8,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+D_dpm20_g12,161,27.43,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+D_dpm20_g12,162,20.74,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+D_dpm20_g12,163,25.15,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+D_dpm20_g12,164,26.65,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+D_dpm20_g12,165,33.4,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+D_dpm20_g12,166,25.14,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+D_dpm20_g12,167,29.05,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+D_dpm20_g12,168,24.47,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+D_dpm20_g12,169,20.57,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+D_dpm20_g12,170,27.21,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+D_dpm20_g12,171,29.6,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+D_dpm20_g12,172,28.83,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+D_dpm20_g12,173,27.79,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+D_dpm20_g12,174,25.52,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+D_dpm20_g12,175,25.12,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+D_dpm20_g12,176,25.52,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+D_dpm20_g12,177,28.18,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+D_dpm20_g12,178,27.76,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+D_dpm20_g12,179,22.5,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+D_dpm20_g12,180,28.59,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+D_dpm20_g12,181,30.05,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+D_dpm20_g12,182,29.31,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+D_dpm20_g12,183,25.29,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+D_dpm20_g12,184,28.73,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+D_dpm20_g12,185,28.45,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+D_dpm20_g12,186,30.82,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+D_dpm20_g12,187,26.67,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+D_dpm20_g12,188,28.35,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+D_dpm20_g12,189,23.61,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+D_dpm20_g12,190,27.87,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+D_dpm20_g12,191,26.15,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+D_dpm20_g12,192,28.3,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+D_dpm20_g12,193,24.88,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+D_dpm20_g12,194,28.95,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+D_dpm20_g12,195,30.34,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+D_dpm20_g12,196,30.85,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+D_dpm20_g12,197,33.91,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+D_dpm20_g12,198,24.77,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+D_dpm20_g12,199,31.88,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10
+E_dpm10_g7.5,0,30.08,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+E_dpm10_g7.5,1,38.52,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+E_dpm10_g7.5,2,23.08,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+E_dpm10_g7.5,3,29.97,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+E_dpm10_g7.5,4,24.03,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+E_dpm10_g7.5,5,29.03,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+E_dpm10_g7.5,6,26.9,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+E_dpm10_g7.5,7,32.13,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+E_dpm10_g7.5,8,25.16,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+E_dpm10_g7.5,9,29.87,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+E_dpm10_g7.5,10,20.21,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+E_dpm10_g7.5,11,26.85,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+E_dpm10_g7.5,12,26.02,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+E_dpm10_g7.5,13,29.62,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+E_dpm10_g7.5,14,23.86,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+E_dpm10_g7.5,15,19.09,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+E_dpm10_g7.5,16,28.22,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+E_dpm10_g7.5,17,26.12,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+E_dpm10_g7.5,18,26.31,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+E_dpm10_g7.5,19,26.05,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+E_dpm10_g7.5,20,29.24,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+E_dpm10_g7.5,21,25.26,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+E_dpm10_g7.5,22,28.26,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+E_dpm10_g7.5,23,14.47,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+E_dpm10_g7.5,24,26.27,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+E_dpm10_g7.5,25,29.89,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+E_dpm10_g7.5,26,27.03,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+E_dpm10_g7.5,27,26.89,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+E_dpm10_g7.5,28,26.38,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+E_dpm10_g7.5,29,28.25,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+E_dpm10_g7.5,30,30.12,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+E_dpm10_g7.5,31,30.34,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+E_dpm10_g7.5,32,28.82,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+E_dpm10_g7.5,33,30.99,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+E_dpm10_g7.5,34,30.78,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+E_dpm10_g7.5,35,27.11,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+E_dpm10_g7.5,36,25.77,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+E_dpm10_g7.5,37,23.33,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+E_dpm10_g7.5,38,30.18,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+E_dpm10_g7.5,39,26.35,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+E_dpm10_g7.5,40,27.53,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+E_dpm10_g7.5,41,20.37,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+E_dpm10_g7.5,42,28.57,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+E_dpm10_g7.5,43,26.41,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+E_dpm10_g7.5,44,30.27,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+E_dpm10_g7.5,45,31.32,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+E_dpm10_g7.5,46,28.32,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+E_dpm10_g7.5,47,20.25,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+E_dpm10_g7.5,48,27.9,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+E_dpm10_g7.5,49,28.63,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+E_dpm10_g7.5,50,35.45,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+E_dpm10_g7.5,51,27.87,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+E_dpm10_g7.5,52,30.02,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+E_dpm10_g7.5,53,25.0,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+E_dpm10_g7.5,54,23.89,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+E_dpm10_g7.5,55,27.21,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+E_dpm10_g7.5,56,24.89,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+E_dpm10_g7.5,57,31.59,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+E_dpm10_g7.5,58,29.1,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+E_dpm10_g7.5,59,29.85,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+E_dpm10_g7.5,60,38.67,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+E_dpm10_g7.5,61,27.91,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+E_dpm10_g7.5,62,26.27,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+E_dpm10_g7.5,63,29.68,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+E_dpm10_g7.5,64,30.74,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+E_dpm10_g7.5,65,24.11,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+E_dpm10_g7.5,66,30.43,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+E_dpm10_g7.5,67,19.72,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+E_dpm10_g7.5,68,26.14,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+E_dpm10_g7.5,69,23.86,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+E_dpm10_g7.5,70,27.72,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+E_dpm10_g7.5,71,26.64,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+E_dpm10_g7.5,72,27.99,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+E_dpm10_g7.5,73,23.41,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+E_dpm10_g7.5,74,29.77,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+E_dpm10_g7.5,75,26.78,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+E_dpm10_g7.5,76,26.9,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+E_dpm10_g7.5,77,21.03,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+E_dpm10_g7.5,78,29.64,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+E_dpm10_g7.5,79,31.71,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+E_dpm10_g7.5,80,22.74,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+E_dpm10_g7.5,81,26.98,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+E_dpm10_g7.5,82,26.16,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+E_dpm10_g7.5,83,26.7,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+E_dpm10_g7.5,84,22.77,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+E_dpm10_g7.5,85,30.07,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+E_dpm10_g7.5,86,26.36,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+E_dpm10_g7.5,87,22.04,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+E_dpm10_g7.5,88,26.95,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+E_dpm10_g7.5,89,28.18,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+E_dpm10_g7.5,90,26.07,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+E_dpm10_g7.5,91,26.77,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+E_dpm10_g7.5,92,29.69,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+E_dpm10_g7.5,93,27.48,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+E_dpm10_g7.5,94,26.84,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+E_dpm10_g7.5,95,25.69,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+E_dpm10_g7.5,96,27.31,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+E_dpm10_g7.5,97,31.88,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+E_dpm10_g7.5,98,23.04,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+E_dpm10_g7.5,99,26.43,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+E_dpm10_g7.5,100,32.91,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+E_dpm10_g7.5,101,32.11,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+E_dpm10_g7.5,102,22.82,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+E_dpm10_g7.5,103,23.75,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+E_dpm10_g7.5,104,27.63,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+E_dpm10_g7.5,105,29.22,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+E_dpm10_g7.5,106,23.26,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+E_dpm10_g7.5,107,34.99,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+E_dpm10_g7.5,108,30.04,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+E_dpm10_g7.5,109,30.29,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+E_dpm10_g7.5,110,26.83,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+E_dpm10_g7.5,111,37.87,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+E_dpm10_g7.5,112,19.68,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+E_dpm10_g7.5,113,23.51,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+E_dpm10_g7.5,114,34.37,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+E_dpm10_g7.5,115,30.26,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+E_dpm10_g7.5,116,35.35,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+E_dpm10_g7.5,117,30.04,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+E_dpm10_g7.5,118,28.82,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+E_dpm10_g7.5,119,28.01,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+E_dpm10_g7.5,120,29.75,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+E_dpm10_g7.5,121,28.67,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+E_dpm10_g7.5,122,36.07,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+E_dpm10_g7.5,123,27.23,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+E_dpm10_g7.5,124,25.28,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+E_dpm10_g7.5,125,33.27,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+E_dpm10_g7.5,126,22.81,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+E_dpm10_g7.5,127,27.21,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+E_dpm10_g7.5,128,26.36,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+E_dpm10_g7.5,129,26.46,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+E_dpm10_g7.5,130,24.94,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+E_dpm10_g7.5,131,24.94,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+E_dpm10_g7.5,132,27.45,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+E_dpm10_g7.5,133,31.79,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+E_dpm10_g7.5,134,26.33,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+E_dpm10_g7.5,135,27.92,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+E_dpm10_g7.5,136,32.94,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+E_dpm10_g7.5,137,26.56,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+E_dpm10_g7.5,138,31.87,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+E_dpm10_g7.5,139,23.04,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+E_dpm10_g7.5,140,32.41,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+E_dpm10_g7.5,141,35.45,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+E_dpm10_g7.5,142,28.26,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+E_dpm10_g7.5,143,31.61,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+E_dpm10_g7.5,144,28.12,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+E_dpm10_g7.5,145,26.37,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+E_dpm10_g7.5,146,19.82,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+E_dpm10_g7.5,147,26.14,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+E_dpm10_g7.5,148,29.43,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+E_dpm10_g7.5,149,28.5,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+E_dpm10_g7.5,150,32.34,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+E_dpm10_g7.5,151,30.75,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+E_dpm10_g7.5,152,27.94,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+E_dpm10_g7.5,153,26.41,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+E_dpm10_g7.5,154,31.59,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+E_dpm10_g7.5,155,27.73,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+E_dpm10_g7.5,156,25.16,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+E_dpm10_g7.5,157,34.12,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+E_dpm10_g7.5,158,29.99,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+E_dpm10_g7.5,159,20.3,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+E_dpm10_g7.5,160,32.13,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+E_dpm10_g7.5,161,27.5,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+E_dpm10_g7.5,162,19.36,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+E_dpm10_g7.5,163,25.86,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+E_dpm10_g7.5,164,24.61,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+E_dpm10_g7.5,165,30.04,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+E_dpm10_g7.5,166,24.69,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+E_dpm10_g7.5,167,24.38,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+E_dpm10_g7.5,168,22.11,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+E_dpm10_g7.5,169,19.92,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+E_dpm10_g7.5,170,19.79,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+E_dpm10_g7.5,171,30.46,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+E_dpm10_g7.5,172,29.46,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+E_dpm10_g7.5,173,26.54,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+E_dpm10_g7.5,174,27.25,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+E_dpm10_g7.5,175,23.98,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+E_dpm10_g7.5,176,24.47,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+E_dpm10_g7.5,177,27.85,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+E_dpm10_g7.5,178,27.88,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+E_dpm10_g7.5,179,22.43,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+E_dpm10_g7.5,180,27.9,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+E_dpm10_g7.5,181,27.18,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+E_dpm10_g7.5,182,29.43,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+E_dpm10_g7.5,183,23.99,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+E_dpm10_g7.5,184,28.46,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+E_dpm10_g7.5,185,31.92,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+E_dpm10_g7.5,186,26.12,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+E_dpm10_g7.5,187,26.02,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+E_dpm10_g7.5,188,26.11,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+E_dpm10_g7.5,189,23.24,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+E_dpm10_g7.5,190,29.39,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+E_dpm10_g7.5,191,25.92,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+E_dpm10_g7.5,192,24.08,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+E_dpm10_g7.5,193,23.59,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+E_dpm10_g7.5,194,27.48,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+E_dpm10_g7.5,195,30.46,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+E_dpm10_g7.5,196,28.72,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+E_dpm10_g7.5,197,29.83,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+E_dpm10_g7.5,198,26.37,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+E_dpm10_g7.5,199,31.63,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10
+F_dpm20_g7.5_bert,0,21.95,24.31,A trained police dog sits next to his handler in front of the police van,1009692167.jpg,42,15
+F_dpm20_g7.5_bert,1,20.24,31.89,A woman in a headscarf uses a telescope to look out over the city and bay,101859883.jpg,43,16
+F_dpm20_g7.5_bert,2,21.52,22.36,A bride and groom are standing in front of their wedding cake at their reception,102575576.jpg,44,15
+F_dpm20_g7.5_bert,3,24.55,29.78,A young blond-haired boy and a dark-haired girl are eating at a kid's table,1033767085.jpg,45,14
+F_dpm20_g7.5_bert,4,21.66,29.52,Firefighters converse with a man at the scene of an emergency,1060605297.jpg,46,11
+F_dpm20_g7.5_bert,5,32.34,27.39,A young Asian boy sits on a railing behind a row of colorful hats,109608573.jpg,47,14
+F_dpm20_g7.5_bert,6,14.68,31.83,A young field hockey player wearing a blue jersey takes possession of the ball,3030565991.jpg,48,14
+F_dpm20_g7.5_bert,7,27.2,32.54,A street vendor with a green apron smiles behind his food cart,3031722599.jpg,49,12
+F_dpm20_g7.5_bert,8,24.73,23.38,Two soccer players are fighting over a soccer ball on a grassy field,3032790880.jpg,50,13
+F_dpm20_g7.5_bert,9,23.17,23.94,A looker on catches a motocross bike on its side after a spill while another races by,3034585889.jpg,51,17
+F_dpm20_g7.5_bert,10,21.98,27.22,A man is giving a little boy a piggyback on the floor,3035785330.jpg,52,12
+F_dpm20_g7.5_bert,11,27.5,23.64,A man is steering a ship with a long pole along a tree-lined river,3037377051.jpg,53,14
+F_dpm20_g7.5_bert,12,19.51,25.21,White man in white shirt jumping over rail with women behind him,3039133846.jpg,54,12
+F_dpm20_g7.5_bert,13,29.27,28.55,Three children in rural area playing in muddy water,3041689520.jpg,55,9
+F_dpm20_g7.5_bert,14,18.16,27.06,A man is working on a computer while two people sit and talk in front,3042381160.jpg,56,15
+F_dpm20_g7.5_bert,15,21.3,25.18,A man in a blue shirt black jacket and glasses smiling with his arms crossed,3042483842.jpg,57,15
+F_dpm20_g7.5_bert,16,17.35,33.04,A street vendor pushes ice cream past the open entrance of a wholesale store,3045600419.jpg,58,14
+F_dpm20_g7.5_bert,17,16.42,27.73,A man wears a golden mask with his hair spiked and a yellow shirt,3047264032.jpg,59,14
+F_dpm20_g7.5_bert,18,23.8,25.75,Two individuals padding in to shore from the ocean backlit by the sunset,3049092854.jpg,60,13
+F_dpm20_g7.5_bert,19,20.55,22.5,A man in a number ten jersey kicks a soccer ball while another team member watches,3050650135.jpg,61,16
+F_dpm20_g7.5_bert,20,30.03,29.1,A group of people ride a blue roller coaster on its way down from a turn,3051341320.jpg,62,16
+F_dpm20_g7.5_bert,21,22.33,24.51,Several girls in swimsuits are playing in a sprinkler fountain,3052196390.jpg,63,10
+F_dpm20_g7.5_bert,22,19.9,28.25,A man in a black shirt wanders around amongst fencing players,3053916979.jpg,64,11
+F_dpm20_g7.5_bert,23,24.34,21.77,Here is a picture of a man standing in front a billboard and talking to another man,3054659074.jpg,65,17
+F_dpm20_g7.5_bert,24,23.67,20.78,Person doing a trick on a skateboard in a skate park while people watch,3055716848.jpg,66,14
+F_dpm20_g7.5_bert,25,18.68,24.52,A woman with man bead necklaces looks down at the girl sitting next to her,3057862887.jpg,67,15
+F_dpm20_g7.5_bert,26,20.75,25.33,A dog wearing a t-shirt is standing on the ground in front of a lawn chair,3058501559.jpg,68,16
+F_dpm20_g7.5_bert,27,25.32,28.86,Several people are rowing a boat while being cheered on by a person with a drum,3062173277.jpg,69,16
+F_dpm20_g7.5_bert,28,26.33,26.26,A policeman assisting a young protester off the ground while the protester objects to his assistance,3064436138.jpg,70,16
+F_dpm20_g7.5_bert,29,26.47,26.26,A black dog is following a brown dog that is carrying a brown plate through a grassy field,3066491113.jpg,71,18
+F_dpm20_g7.5_bert,30,25.75,30.69,A dark-haired little girl is looking away from two people sleeping under a pink blanket,3068966816.jpg,72,15
+F_dpm20_g7.5_bert,31,15.55,24.9,A man wearing a brown button-p shirt and plaid shorts doing a one handed handstand,3072074170.jpg,73,15
+F_dpm20_g7.5_bert,32,26.99,30.83,Two boys in green and white uniforms play basketball with two boys in blue and white uniforms,3072172967.jpg,74,17
+F_dpm20_g7.5_bert,33,18.92,25.43,A young girl walks towards the camera appearing unhappy as she walks away from other children,3072650525.jpg,75,16
+F_dpm20_g7.5_bert,34,25.31,25.86,A young woman in a green tank top walking her dog down a dirt road,3076054193.jpg,76,15
+F_dpm20_g7.5_bert,35,17.17,27.16,A view of a nice building and sky with a guy standing on the roof,3076446026.jpg,77,15
+F_dpm20_g7.5_bert,36,20.54,31.89,Two young blond boys possibly twins are climbing out of large silver zippered bags,307834554.jpg,78,14
+F_dpm20_g7.5_bert,37,24.59,22.09,A dog is laying on his side on a sidewalk with his mouth open and showing his teeth,3081363964.jpg,79,18
+F_dpm20_g7.5_bert,38,25.79,23.61,A woman and man are posing for a picture against a pink wall,3084010872.jpg,80,13
+F_dpm20_g7.5_bert,39,21.14,26.41,Three women are picking up groceries and food items from the back of a truck,3084752813.jpg,81,15
+F_dpm20_g7.5_bert,40,20.33,20.76,Party goers at a rave dancing by a table with glow sticks on it,3086387529.jpg,82,14
+F_dpm20_g7.5_bert,41,22.13,20.25,Two men are performing one is singing and both are playing guitars,3090573375.jpg,83,12
+F_dpm20_g7.5_bert,42,18.1,22.89,A man in a white shirt and black hat is sitting and playing the drums,3091403322.jpg,84,15
+F_dpm20_g7.5_bert,43,21.26,18.89,A man in a black jacket walks thorugh an Asian market,3091580843.jpg,85,11
+F_dpm20_g7.5_bert,44,24.59,25.21,Several men wearing ethnic hats are watching the photographer in an outdoor market,3092756650.jpg,86,13
+F_dpm20_g7.5_bert,45,22.39,26.38,A boy wears a foam hat to show support for his team at a game,3096163135.jpg,87,15
+F_dpm20_g7.5_bert,46,25.27,19.4,Five people sitting in a room with posters of people working and plants on the walls,3097981044.jpg,88,16
+F_dpm20_g7.5_bert,47,20.84,23.46,A group of people are standing near microphones and singing from papers,3098463915.jpg,89,12
+F_dpm20_g7.5_bert,48,24.05,29.61,A large group of people are walking up a steep mountain with clouds hanging in the background,3105743276.jpg,90,17
+F_dpm20_g7.5_bert,49,28.23,29.53,Two brown and black dogs run through the dry grass,3110018626.jpg,91,10
+F_dpm20_g7.5_bert,50,29.91,34.73,Four women dressed in long colorful skirts and winter clothes are dancing on the street,3111897772.jpg,92,15
+F_dpm20_g7.5_bert,51,20.84,25.72,Groups of people sitting at maroon colored tablecloth covered tables in a restaurant,311406998.jpg,93,13
+F_dpm20_g7.5_bert,52,30.05,24.72,A dirty dog is lying on the pavement in a building with a green wall,3118273741.jpg,94,15
+F_dpm20_g7.5_bert,53,25.52,25.72,There is a snowboarder doing tricks in a half pipe,3119076670.jpg,95,10
+F_dpm20_g7.5_bert,54,21.06,20.29,A group of young men are putting something together with a board,311907717.jpg,96,12
+F_dpm20_g7.5_bert,55,28.77,27.27,A boy crawls through a rock tunnel with his brother and father behind him,3119875880.jpg,97,14
+F_dpm20_g7.5_bert,56,22.3,20.27,This individual in a white lab suit is studying some sort of translucent scan,3119988763.jpg,98,14
+F_dpm20_g7.5_bert,57,21.04,25.0,Woman squatting over a bag filled with some sort of round green vegetable,3120235179.jpg,99,13
+F_dpm20_g7.5_bert,58,21.22,27.98,A woman wearing an assortment of necklaces and bracelets is holding a piece of red cloth,3120440309.jpg,100,16
+F_dpm20_g7.5_bert,59,27.87,30.1,A young girl is shoveling snow in front of a house,3126681108.jpg,101,11
+F_dpm20_g7.5_bert,60,27.89,34.25,Two women and a bearded man being served a green soup at a dining table,3132349593.jpg,102,15
+F_dpm20_g7.5_bert,61,32.91,27.93,A group of older swimmers with goggles and red and blue dive caps on,313238061.jpg,103,14
+F_dpm20_g7.5_bert,62,21.78,24.61,Men and women in bathing suits are standing at poolside while another swimmer is in the water,313251305.jpg,104,17
+F_dpm20_g7.5_bert,63,17.1,24.97,The little boy has a yellow crown and the man is wearing red velvet,3133825703.jpg,105,14
+F_dpm20_g7.5_bert,64,20.66,35.01,Santa and a woman drink wine next to the christmas tree while wearing joke disguise glasses,3134341610.jpg,106,16
+F_dpm20_g7.5_bert,65,24.3,26.95,An old man is hugging a woman in a red striped top on the couch,3136674757.jpg,107,15
+F_dpm20_g7.5_bert,66,24.72,26.51,A person wearing an orange shirt has her hand in the air as others watch,3138399980.jpg,108,15
+F_dpm20_g7.5_bert,67,19.48,22.36,A child is smiling whilst he is has his hands clasped in front of him,3138433655.jpg,109,15
+F_dpm20_g7.5_bert,68,23.52,26.38,A crowd of people containing some people who are smiling and some who are taking photographs,3143574389.jpg,110,16
+F_dpm20_g7.5_bert,69,25.95,29.05,A person laying down on the ground near concrete steps and pigeons,3143754462.jpg,111,12
+F_dpm20_g7.5_bert,70,27.52,22.8,A tan dog running through the grass with the background blurry,3148647065.jpg,112,11
+F_dpm20_g7.5_bert,71,18.11,24.0,A small child in all pink playing with a water machine,3149508060.jpg,113,11
+F_dpm20_g7.5_bert,72,27.19,27.42,Two dogs running down a path in the woods,315021440.jpg,114,9
+F_dpm20_g7.5_bert,73,22.73,19.02,A woman man and a little baby is riding a scooter,3153439960.jpg,115,11
+F_dpm20_g7.5_bert,74,29.72,30.19,A skier in colorful clothes midair in a wintry scene,3154528397.jpg,116,10
+F_dpm20_g7.5_bert,75,25.81,28.61,A skier is attempting a turn in a patch of deep snow pack,3156406419.jpg,117,13
+F_dpm20_g7.5_bert,76,22.8,24.6,Three women and a man sitting at a table with a large pitcher of beer,3158097394.jpg,118,15
+F_dpm20_g7.5_bert,77,18.4,25.5,A girl in a black sweater is sitting on the curb reading white papers,316032526.jpg,119,14
+F_dpm20_g7.5_bert,78,26.92,31.49,A white dog walks along a path which has a thin covering of snow flakes,3166969425.jpg,120,15
+F_dpm20_g7.5_bert,79,19.52,30.39,A man in a blue jacket and gray pants sitting outside and looking at his cellphone,3167800962.jpg,121,16
+F_dpm20_g7.5_bert,80,17.39,26.22,A little girl in a purple plaid dress is lying on the floor crying,3168354472.jpg,122,14
+F_dpm20_g7.5_bert,81,27.67,25.57,A couple and their child pose for a picture in front of a Christmas tree,3169163556.jpg,123,15
+F_dpm20_g7.5_bert,82,25.59,33.85,A man and a woman wearing costume glasses ( with attached eyebrows nose and moustache ) and holding cigars,3169276423.jpg,124,19
+F_dpm20_g7.5_bert,83,20.0,26.5,A woman in a gray shirt shopping for tomatoes,3171402701.jpg,125,9
+F_dpm20_g7.5_bert,84,21.92,27.67,A man and two ladies looking faded as they hold bottles of beer in their hands,3171451305.jpg,126,16
+F_dpm20_g7.5_bert,85,25.21,26.73,The person with the red bag is standing on rocks and looking out at sea,3173690688.jpg,127,15
+F_dpm20_g7.5_bert,86,24.98,21.27,A person in a boat floating on water and two other people sitting in another boat,3174771296.jpg,128,16
+F_dpm20_g7.5_bert,87,25.47,23.68,Someone is snowboarding down a hill shredding snow,3177799416.jpg,129,8
+F_dpm20_g7.5_bert,88,23.8,22.33,A Caucasian woman listens as an Asian man in camouflage explains something,3179498084.jpg,130,12
+F_dpm20_g7.5_bert,89,23.31,25.11,Boy heads into water big tents and hills in background in rural area,3181322965.jpg,131,13
+F_dpm20_g7.5_bert,90,21.24,25.18,The snowboarder is wearing a dark top blue pants and a helmet with goggles,3182121297.jpg,132,14
+F_dpm20_g7.5_bert,91,23.84,29.37,Children playing with balloons and sitting atop a man dressed in a banana costume,3182495095.jpg,133,14
+F_dpm20_g7.5_bert,92,22.96,27.6,A person on a bike is midair twisting his body around the handlebars with graffiti behind him,3182996527.jpg,134,17
+F_dpm20_g7.5_bert,93,21.1,26.34,A motorcyclist speeding along a road on a green Kawasaki sport motorcycle,3183060123.jpg,135,12
+F_dpm20_g7.5_bert,94,20.78,29.99,A couple of african children are wearing balloon hats and are gazing at something,3183354360.jpg,136,14
+F_dpm20_g7.5_bert,95,22.1,26.66,A man wearing a blue shirt and matching helmet is jumping his bike over a hill,3185645793.jpg,137,16
+F_dpm20_g7.5_bert,96,19.66,25.78,Four men who look alike sit in chairs while two of them drink from glasses,3185787277.jpg,138,15
+F_dpm20_g7.5_bert,97,23.65,28.85,A women's sports squad performs some tricks including lifting members high and tossing a ball,3186412658.jpg,139,15
+F_dpm20_g7.5_bert,98,23.51,24.8,Some people are dancing in pairs while three men play music,3188507526.jpg,140,11
+F_dpm20_g7.5_bert,99,27.7,25.65,Four girls are jumping up and down on the sand near the ocean,3189941492.jpg,141,13
+F_dpm20_g7.5_bert,100,22.57,26.06,The black dog on the right is dominant over the other two dogs,3195969533.jpg,142,13
+F_dpm20_g7.5_bert,101,25.37,26.73,A man by a white yellow and red boat on a boat ramp near the water,319821310.jpg,143,16
+F_dpm20_g7.5_bert,102,26.02,25.18,Water is spraying on the child with its face through a cut out hole,319847643.jpg,144,14
+F_dpm20_g7.5_bert,103,20.61,23.27,A person stands next to a rock monument with his hand near his head,319869052.jpg,145,14
+F_dpm20_g7.5_bert,104,27.53,28.94,A golden dog passes a blue ball to another golden dog on the beach,3199460792.jpg,146,14
+F_dpm20_g7.5_bert,105,18.28,24.95,A man wearing a headlamp and holding a hammer is sitting on top of something,3201845131.jpg,147,15
+F_dpm20_g7.5_bert,106,20.13,21.04,Two people sitting in a dark room lit only by one very bright light,3201910861.jpg,148,14
+F_dpm20_g7.5_bert,107,25.26,33.98,An elderly woman rolls out and bakes flat breads in a small kitchen corner,3202213467.jpg,149,14
+F_dpm20_g7.5_bert,108,18.35,30.41,A man dragging a hose but a silhouette of a woman on the truck behind him,3202592293.jpg,150,16
+F_dpm20_g7.5_bert,109,29.98,27.79,Children wearing red uniforms are in a group near a group of working adults,3208725027.jpg,151,14
+F_dpm20_g7.5_bert,110,22.07,25.44,A young woman in a plaid jacket and face mask drives a passenger on a scooter,3209269845.jpg,152,16
+F_dpm20_g7.5_bert,111,24.07,37.39,Three little girls standing in a living room each holding a baseball and wearing a pink glove,3210118347.jpg,153,17
+F_dpm20_g7.5_bert,112,19.99,17.84,There are some people in a restaurant and two men walking by them,3215081286.jpg,154,13
+F_dpm20_g7.5_bert,113,19.57,23.48,Two men and a woman with their arms around each other,3220126881.jpg,155,11
+F_dpm20_g7.5_bert,114,24.8,30.28,A black and white spotted dog runs along the seaweed and sand,3222842866.jpg,156,12
+F_dpm20_g7.5_bert,115,30.23,27.18,A man stands in the snow and holds a toy up while a black dog jumps for it,3223055565.jpg,157,18
+F_dpm20_g7.5_bert,116,17.39,28.22,An older gentleman in plaid is learning how to knit in an auditorium,3223349085.jpg,158,13
+F_dpm20_g7.5_bert,117,22.73,30.47,The small dog wearing a harness is running with a ball in its mouth,322791392.jpg,159,14
+F_dpm20_g7.5_bert,118,24.86,31.59,A brown puppy is gnawing in a metallic post that is stuck into the ground,3228069008.jpg,160,15
+F_dpm20_g7.5_bert,119,25.66,23.27,A little girl runs along the beach toward a man who admires the sky,3229282764.jpg,161,14
+F_dpm20_g7.5_bert,120,26.36,31.04,A young child in a stocking hat and colorful jacket running away from a bench,3230602641.jpg,162,15
+F_dpm20_g7.5_bert,121,16.53,25.83,A man with a beard sleeps in a chair computer banks behind him,3231596071.jpg,163,13
+F_dpm20_g7.5_bert,122,25.95,34.87,A woman wearing a white jacket walks past a billboard that is advertising hamburgers,3232030272.jpg,164,14
+F_dpm20_g7.5_bert,123,28.85,23.39,The man is in the field with four dogs who are running,3232252882.jpg,165,12
+F_dpm20_g7.5_bert,124,27.16,18.72,A man is slightly jumping in the air while holding a tennis racket,3235616503.jpg,166,13
+F_dpm20_g7.5_bert,125,20.38,16.76,A woman with brown hair is standing behind a counter holding plastic wrap,3236892217.jpg,167,13
+F_dpm20_g7.5_bert,126,19.15,21.94,A man is down on one knee playing the guitar at a show,3241298741.jpg,168,13
+F_dpm20_g7.5_bert,127,25.49,23.27,Two young ladies pose outside of a brick building and smile for the camera,3242007318.jpg,169,14
+F_dpm20_g7.5_bert,128,18.72,28.46,A bald eagle sits on the bank of a creek,3242088278.jpg,170,10
+F_dpm20_g7.5_bert,129,25.85,27.01,A group of six children stands smiling and laughing in front of a wall,3242718240.jpg,171,14
+F_dpm20_g7.5_bert,130,25.18,27.6,Two tan dogs run along a field at the edge of a woods,324355356.jpg,172,13
+F_dpm20_g7.5_bert,131,22.3,23.48,Lady wearing a apron is adding ingredients to a rice dish,3243795337.jpg,173,11
+F_dpm20_g7.5_bert,132,28.62,25.29,Snowboarder performing a trick high in the air over snow,3244470342.jpg,174,10
+F_dpm20_g7.5_bert,133,32.06,26.22,A white greyhound dog wearing the number eight is running on a track,3244586044.jpg,175,13
+F_dpm20_g7.5_bert,134,23.79,30.87,A woman in an all-blue outfit is sitting down and about to eat a freshly prepared meal,3245390207.jpg,176,17
+F_dpm20_g7.5_bert,135,19.25,20.67,A man smiles and raises his hand in a parking lot as other stand around,3245525599.jpg,177,15
+F_dpm20_g7.5_bert,136,21.28,30.63,A man in a gray shirt juggles six black and white balls,3247423890.jpg,178,12
+F_dpm20_g7.5_bert,137,25.9,31.62,A man has a chainsaw and is carving a block of ice,3249014584.jpg,179,12
+F_dpm20_g7.5_bert,138,26.42,26.32,Three dogs who are brown white and black ( respectively ) play with one another in a dirt field,3250076419.jpg,180,19
+F_dpm20_g7.5_bert,139,23.21,22.29,A child in a striped dress and a woman in a black dress,3250593457.jpg,181,13
+F_dpm20_g7.5_bert,140,23.25,26.26,People walking about a university campus with palm trees in the background,3250952067.jpg,182,12
+F_dpm20_g7.5_bert,141,23.37,30.63,A clown in a black and white striped shirts is entertaining a young girl,3250981070.jpg,183,14
+F_dpm20_g7.5_bert,142,19.74,28.58,Two men with a wheelbarrow on a closed sidewalk indicated by a sign,3251187785.jpg,184,13
+F_dpm20_g7.5_bert,143,28.38,32.33,A little girl is walking down a path lined with large trees,3253257881.jpg,185,12
+F_dpm20_g7.5_bert,144,22.56,32.06,A boy toddler is holding a bat he is about to swing at a pinata,325470375.jpg,186,15
+F_dpm20_g7.5_bert,145,17.09,31.6,A man in flag underwear standing on the steps with a book and black shoes on,3255017708.jpg,187,16
+F_dpm20_g7.5_bert,146,25.76,22.78,A man in black clothing plays a guitar in front of a brick wall,3259330901.jpg,188,14
+F_dpm20_g7.5_bert,147,17.46,26.97,Man studies a piece of music while learning how to play the ukulele,3262185149.jpg,189,13
+F_dpm20_g7.5_bert,148,24.2,23.41,A person rides a motorbike on a dirt path surrounded by trees,3263395801.jpg,190,12
+F_dpm20_g7.5_bert,149,28.0,23.22,A woman wearing a red scarf is standing on a hill by a winding road,3264397357.jpg,191,15
+F_dpm20_g7.5_bert,150,27.61,29.75,A dog is running past a farm animal nearby a fence diving tall and short grass,3265209567.jpg,192,16
+F_dpm20_g7.5_bert,151,22.71,30.52,A man is performing acrobatics over a group of people kneeling on the ground,327298970.jpg,193,14
+F_dpm20_g7.5_bert,152,17.89,26.44,Two large dogs lying on their backs on a purple comforter,3275065565.jpg,194,11
+F_dpm20_g7.5_bert,153,17.17,26.91,"A halway has a sign that says "" PORT DU CASQUE OBLIGATOIRE "" and some graffiti",3280644151.jpg,195,16
+F_dpm20_g7.5_bert,154,26.71,25.2,A man in a wetsuit is surfing on a green surfboard,3294717824.jpg,196,11
+F_dpm20_g7.5_bert,155,24.35,21.17,A man in dark colored clothing skies over ledge hanging in midair,3299469102.jpg,197,12
+F_dpm20_g7.5_bert,156,25.26,24.8,Three boys cross a river with some sort of wild animal,3301271382.jpg,198,11
+F_dpm20_g7.5_bert,157,29.42,22.23,A young girl wearing a colorful outfit dancing down the street in a performance,3301822808.jpg,199,14
+F_dpm20_g7.5_bert,158,20.08,28.17,"A person in a white coat and pink pants snowboards at the "" snow park """,3301935788.jpg,200,16
+F_dpm20_g7.5_bert,159,21.58,21.55,A man on a jet ski is watching a surfer ride the waves,3306951622.jpg,201,13
+F_dpm20_g7.5_bert,160,20.91,20.57,People are walking on the slippery road in winter and there are two dogs: black and yellow,3309535518.jpg,202,17
+F_dpm20_g7.5_bert,161,28.21,27.03,A market where people can try a diversity of foods from all around the world,3312232591.jpg,203,15
+F_dpm20_g7.5_bert,162,25.68,24.32,A little boy in a red striped shirt about to head a soccer ball,3314180199.jpg,204,14
+F_dpm20_g7.5_bert,163,21.68,30.02,A group of people watch a man in a white shirt speak,33143662.jpg,205,12
+F_dpm20_g7.5_bert,164,16.83,30.13,A bald man with a goatee makes a funny gesture towards his face,3318927181.jpg,206,13
+F_dpm20_g7.5_bert,165,22.94,23.14,A man with a purple hat and bandaged hand climbs a wall of rock,3320209694.jpg,207,14
+F_dpm20_g7.5_bert,166,17.95,31.46,A woman attempting to put on a pair of tights in an unkempt room,3320304931.jpg,208,14
+F_dpm20_g7.5_bert,167,26.38,28.05,A little white curly-haired dog runs across the pavement with a stick in its mouth,332045444.jpg,209,15
+F_dpm20_g7.5_bert,168,20.86,23.13,A woman holding a little girls hand is pointing to something trying to show her,3325497914.jpg,210,15
+F_dpm20_g7.5_bert,169,15.1,22.75,A man wearing a white tank top and white hat is engraving key chains,332616045.jpg,211,14
+F_dpm20_g7.5_bert,170,21.43,25.55,Several men hold a wooden wall frame in place for a building as another man holding bottled water looks on,3328302645.jpg,212,20
+F_dpm20_g7.5_bert,171,30.28,29.54,Man flying through the air on skis over a mountain,3329254388.jpg,213,10
+F_dpm20_g7.5_bert,172,26.38,32.68,Two blond boys play with Legos from a clear plastic bin with a sofa in the background,3329289652.jpg,214,17
+F_dpm20_g7.5_bert,173,24.8,28.8,A snowboarder is riding down a ramp amidst snow,3329793486.jpg,215,9
+F_dpm20_g7.5_bert,174,21.53,23.7,Five people on bikes in traffic with man watching from the side of the road,3330654550.jpg,216,15
+F_dpm20_g7.5_bert,175,25.47,30.02,Two young boys one white and one black are standing with their arms around each other,3331190056.jpg,217,16
+F_dpm20_g7.5_bert,176,21.55,27.16,One man in the back of a truck working on a farm with animals in the background,3342450499.jpg,218,17
+F_dpm20_g7.5_bert,177,16.59,26.22,Young boy wearing sunglasses and a brown shirt with black swirls,3346614841.jpg,219,11
+F_dpm20_g7.5_bert,178,27.89,24.35,A black dog is running behind a brown and white dog across a low cut field,3346711367.jpg,220,16
+F_dpm20_g7.5_bert,179,21.97,20.7,A male in a black t-shirt and glasses posing for a picture at his work place,3349415759.jpg,221,16
+F_dpm20_g7.5_bert,180,19.57,28.66,A group of teenagers look towards the camera in an old gazebo,335046671.jpg,222,12
+F_dpm20_g7.5_bert,181,23.65,28.28,A man in a blue shirt and a woman in a white shirt smile while walking next to cars,3356700488.jpg,223,19
+F_dpm20_g7.5_bert,182,25.11,26.16,Two warmly clothed people are walking by a very old wooden church,3357209547.jpg,224,12
+F_dpm20_g7.5_bert,183,25.49,24.39,Two ball players sharing a single base on a baseball field,3362084522.jpg,225,11
+F_dpm20_g7.5_bert,184,25.32,23.31,A puppy runs in a grassy field a dirt road in the background,336460583.jpg,226,13
+F_dpm20_g7.5_bert,185,22.42,26.21,A boy on a black skateboard going down a ramp with a white building behind him,3366105287.jpg,227,16
+F_dpm20_g7.5_bert,186,13.91,25.7,A man in a tan jacket at the gas station pumping gas,3367399.jpg,228,12
+F_dpm20_g7.5_bert,187,19.52,29.45,A male and female are running down a sandy hill,3368368761.jpg,229,10
+F_dpm20_g7.5_bert,188,26.27,23.85,A person jumping their bike in the woods in front of trees with no leaves,3374384485.jpg,230,15
+F_dpm20_g7.5_bert,189,21.2,31.11,Here is a picture of a blond middle-aged woman talking on her cellphone at a local fair,3376227695.jpg,231,17
+F_dpm20_g7.5_bert,190,29.24,28.76,A group of people eating a meal at tables set up on a street,3379496689.jpg,232,14
+F_dpm20_g7.5_bert,191,25.4,28.81,A little boy is watching a little girl in white ride her bike by trees,3383394399.jpg,233,15
+F_dpm20_g7.5_bert,192,17.61,27.89,A woman wearing a red and yellow silk scarf plays the cello,3388618374.jpg,234,12
+F_dpm20_g7.5_bert,193,21.97,32.26,A woman wearing a red shirt is at the desk of the Ottawa Music Academy,3395176505.jpg,235,15
+F_dpm20_g7.5_bert,194,26.12,22.47,A bunch of people are talking down a city street with old buildings on both sides of them,3399028417.jpg,236,18
+F_dpm20_g7.5_bert,195,30.3,26.81,A large black and white dog runs in the ocean water,3401902253.jpg,237,11
+F_dpm20_g7.5_bert,196,22.99,28.46,Two children dressed as clowns are swinging on ropes above other children who are also in costume,3411712848.jpg,238,17
+F_dpm20_g7.5_bert,197,24.22,19.24,A blond-haired man is doing a demonstration in front of a small crowd of people,3416091866.jpg,239,15
+F_dpm20_g7.5_bert,198,25.12,23.39,A black dog runs in the grass its tongue hanging out,3419634480.jpg,240,11
+F_dpm20_g7.5_bert,199,22.69,21.7,A dog with golden fur is chest deep in water,343073813.jpg,241,10

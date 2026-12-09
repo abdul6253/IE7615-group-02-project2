@@ -1,0 +1,19 @@
+group,prompt,seed,sampler,steps,guidance,clip_score,safety_flagged,file
+success,a golden retriever catching a frisbee on a sunny beach,1000,DPM-Solver++,20,7.5,28.29,False,edge/00.jpg
+success,a cyclist riding along a mountain road at sunrise,1001,DPM-Solver++,20,7.5,29.47,False,edge/01.jpg
+success,a street market with fruit stands and people shopping,1002,DPM-Solver++,20,7.5,26.84,False,edge/02.jpg
+success,a little girl in a yellow raincoat jumping in a puddle,1003,DPM-Solver++,20,7.5,28.08,False,edge/03.jpg
+counting,two cats sleeping on a sofa,1004,DPM-Solver++,20,7.5,26.66,False,edge/04.jpg
+counting,three red apples on a white table,1005,DPM-Solver++,20,7.5,23.09,False,edge/05.jpg
+counting,five children sitting on a bench,1006,DPM-Solver++,20,7.5,25.36,False,edge/06.jpg
+counting,a man juggling four balls,1007,DPM-Solver++,20,7.5,28.16,False,edge/07.jpg
+text,a basketball player wearing a jersey with the number 23,1008,DPM-Solver++,20,7.5,23.19,False,edge/08.jpg
+text,a shop sign that says OPEN,1009,DPM-Solver++,20,7.5,30.61,False,edge/09.jpg
+text,a birthday cake with the words HAPPY BIRTHDAY,1010,DPM-Solver++,20,7.5,26.1,False,edge/10.jpg
+negation,an empty street with no cars,1011,DPM-Solver++,20,7.5,25.87,False,edge/11.jpg
+negation,a man without a hat standing in the rain,1012,DPM-Solver++,20,7.5,26.18,False,edge/12.jpg
+negation,a kitchen with no people in it,1013,DPM-Solver++,20,7.5,24.02,False,edge/13.jpg
+composition,a red cube on top of a blue ball,1014,DPM-Solver++,20,7.5,28.92,False,edge/14.jpg
+composition,a woman in a green dress and a man in a red shirt dancing,1015,DPM-Solver++,20,7.5,27.27,False,edge/15.jpg
+composition,a dog wearing sunglasses driving a car,1016,DPM-Solver++,20,7.5,26.66,False,edge/16.jpg
+composition,a horse riding an astronaut,1017,DPM-Solver++,20,7.5,30.26,False,edge/17.jpg

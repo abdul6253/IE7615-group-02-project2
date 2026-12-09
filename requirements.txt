@@ -1,13 +1,24 @@
-# Versions used for the reported Milestone 1 results (Google Colab, NVIDIA Tesla T4, Python 3.13)
-torch==2.11.0
-transformers==5.20.1
-diffusers==0.41.0
-accelerate
-peft
-datasets
-imagehash
-ftfy
-pandas
-numpy
-pillow
-matplotlib
+# Pinned versions used for the final results (Milestones 3 and 4):
+# Google Colab, NVIDIA Tesla T4, Python 3.13.16, CUDA 13.0.
+# Install:  pip install -r requirements.txt
+# (On a machine with another CUDA version, install torch and torchvision first from https://pytorch.org.)
+torch==2.14.1
+torchvision==0.29.1
+diffusers==0.42.1
+transformers==5.22.1
+tokenizers==0.23.3
+huggingface_hub==1.33.0
+safetensors==0.8.0
+accelerate==1.15.0
+peft==0.21.2
+datasets==4.8.5
+clean-fid==0.1.35
+torchmetrics==1.9.0
+torch-fidelity==0.3.0
+scipy==1.16.3
+numpy==2.4.6
+pandas==2.2.3
+pillow==11.3.0
+matplotlib==3.10.0
+ImageHash==4.3.2
+ftfy==6.3.1

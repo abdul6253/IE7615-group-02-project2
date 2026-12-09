@@ -1,0 +1,12 @@
+# Conda environment for the project (same pinned versions as requirements.txt).
+# Create:   conda env create -f environment.yml
+# Activate: conda activate t2i-group02
+name: t2i-group02
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - jupyterlab
+  - pip:
+      - -r requirements.txt

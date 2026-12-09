@@ -1,0 +1,7 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.42.1",
+  "transformers": "5.22.1",
+  "setting": "DPM-Solver++ 20 steps, guidance 7.5 (configuration B)"
+}

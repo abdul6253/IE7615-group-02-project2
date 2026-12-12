@@ -1,6 +1,7 @@
 # Dataset images: Flickr30k is non-commercial research use only, not redistributed.
 # Rebuild them with notebooks/01_dataset_preparation.ipynb.
 data/flickr30k_subset/images/
+data/flickr30k_subset/**/*.jpg
 
 # Metric cache files made by notebook 06
 m3_evaluation/_metrics/

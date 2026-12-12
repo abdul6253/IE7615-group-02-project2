@@ -1,0 +1,17 @@
+{
+  "pretrained_correct": {
+    "average_correct_similarity": 0.32339635491371155,
+    "average_mismatched_similarity": 0.1541610211133957,
+    "top_1_retrieval_accuracy": 1.0
+  },
+  "lora_correct": {
+    "average_correct_similarity": 0.3325914144515991,
+    "average_mismatched_similarity": 0.1509319394826889,
+    "top_1_retrieval_accuracy": 1.0
+  },
+  "lora_empty": {
+    "average_correct_similarity": 0.19201278686523438,
+    "average_mismatched_similarity": 0.19201278686523438,
+    "top_1_retrieval_accuracy": 0.16666666666666666
+  }
+}

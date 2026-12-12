@@ -59,3 +59,26 @@
 - [x] Commit all evaluation artifacts, generated samples, prompts, seeds, and documentation to the project repo.
 - [x] Record final commit hash for submission.
 - [x] Submit to Canvas.
+
+---
+
+# Milestone 4 — Canvas Submission Checklist
+
+- [x] Write final 6-8 page report covering introduction/motivation, background/related work, methodology/model architecture, experimental setup and results, analysis/discussion, and conclusion. (`docs/Project2_Final_Report.pdf`)
+- [x] Incorporate evaluation from M3 (FID/IS metrics, prompt-alignment analysis, parameter sensitivity experiments, and visualizations) in final report.
+- [x] Write dedicated ethical considerations and conclusion section covering consent in training data, deepfakes, copyright, environmental cost, and representation and bias. Include mitigation strategies with analysis.
+- [x] Write final conclusion summarizing key findings, limitations, learnings, and future improvement potential.
+- [x] Curate minimum 20 prompt->image examples demonstrating range of the pipeline's behavior, including strong successes, partial successes, characteristic failures, and edge cases. (`docs/Project2_Final_Gallery.pdf`)
+- [x] Label each generated example with its original prompt, key parameter settings, and a short caption explaining what the example illustrates.
+- [x] Finalize GitHub repo with pinned dependencies and reproducible enviornment specification. (`requirements.txt`/`environment.yml`)
+- [x] Update README with clear instructions for environment setup, model training, image inference, evaluation, and reproducing headline results. (`readme.md`)
+- [x] Organize and clean up project notebooks as necessary so reviewer can easily navigate the dataset preparate, embedding, integration, training, generation, and evaluation workflows. (`notebooks/*`)
+- [x] Include dataset card from M1 in final repo. (`docs/dataset_card.md`)
+- [x] Include integration writeup from M2 in the final repo. (`docs/Project2_M2_Integration_Writeup.pdf`)
+- [x] Include all evaluation artifacts from M3 in final repo. (`m3_evaluation/*`)
+- [x] Prepare presentation slide deck for 15-20 min demo. (`docs/Project2_Final_Presentation.pdf`)
+- [x] Create demo notebook in preparation for live demo during presentation. (`notebooks/07_demo.ipynb`)
+- [x] Perform repo hygeine pass.
+- [x] Commit final changes to the repo.
+- [x] Record final commit hash for submission.
+- [x] Submit to Canvas.
